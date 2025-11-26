@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vancouver Lookout - Home</title>
+    <link rel="stylesheet" href="/assets/css/Home_style.css" />
+    <link rel="stylesheet" href="/assets/css/Responsive/Home_responsive.css">
+    <link rel="stylesheet" href="/assets/css/Responsive/home.js">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&family=Manrope:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Poppins:wght@100&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Special+Gothic+Expanded+One&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+</head>
+
+<body>
+    <!-- 1) Top blue line: 1440×36 -->
+    <div class="topline">
+        <div class="canvas">
+            <p>OPEN 10AM TO 6PM (LAST ELEVATOR UP 5:30PM)</p>
+        </div>
+    </div>
+
+    <!-- 2) Header: 1440×80 -->
+    <header class="header">
+        <div class="canvas">
+            <div class="header-inner">
+                <div class="navwrap">
+                    <a class="brand" href="/Home.html">
+                        <img src="/assets/images/home/logo.svg" alt="Vancouver Lookout" />
+                    </a>
+
+                    <!-- Hamburger Btn -->
+                    <button class="menu-toggle" id="menuToggle">
+                        <img src="/assets/icons/hamburger.svg" alt="Menu" />
+                    </button>
+
+                    <nav class="nav_links">
+                        <a href="/About.html">About</a>
+                        <a href="/Hours.html">Plan Your Visit</a>
+                        <a href="/Event.html">Private Rentals</a>
+                        <a href="/Contact.html">Contact</a>
+                    </nav>
+                    <button class="buy" href="#">
+                        <span class="text">Buy Now</span>
+                        <span class="btn-img">
+                            <img src="/assets/icons/Arrow Right Up.svg" alt="" />
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Nav -->
+        <div class="mobile-nav" id="mobileNav">
+            <p class="mobile-hours">OPEN 10AM TO 6PM (LAST ELEVATOR UP 5:30PM)</p>
+            <div class="mobile-top">
+                <img src="/assets/images/home/logo.svg" alt="Vancouver Lookout" class="mobile-logo" />
+                <button class="close-btn" id="closeMenu">
+                    <img src="/assets/icons/hamburger_close.svg" alt="Close" />
+                </button>
+            </div>
+
+            <div class="mobile-menu-main">
+                <ul class="mobile-menu">
+                    <li class="dropdown">
+                        <a href="/About.html">ABOUT</a>
+                    </li>
+                    <li class="dropdown">
+                        <a href="/Hours.html">PLAN YOUR VISIT</a>
+                    </li>
+                    <li><a href="/Event.html">PRIVATE RENTALS</a></li>
+                    <li><a href="/Contact.html">CONTACT</a></li>
+                </ul>
+
+                <button class="buy mobile-buy">
+                    <span class="text">Buy Now</span>
+                    <span class="btn-img">
+                        <img src="/assets/icons/Arrow Right Up.svg" alt="" />
+                    </span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- =====HERO SECTION===== -->
+    <section class="hero">
+        <div class="canvas">
+            <div class="hero-inner">
+                <div class="hero-inner-inner">
+                    <aside class="hours-card" aria-labelledby="hoursTitle">
+                        <div class="hours-title">
+                            <h2 id="hoursTitle">Open Daily 10AM - 6PM</h2>
+                            <p class="hc-sub">Last elevator up 30min prior to closing time</p>
+                        </div>
+
+                        <div class="hc-alert">
+                            <div class="dates">
+                                <p>Early closure (3)</p>
+                            </div>
+                            <div class="timing">
+                                <p>November 12th, 10AM - 2:30 PM</p>
+                                <p>November 12th, 10AM - 2:30 PM</p>
+                                <p>November 12th, 10AM - 2:30 PM</p>
+                                <p>November 12th, 10AM - 2:30 PM</p>
+                                <p>November 12th, 10AM - 2:30 PM</p>
+
+                            </div>
+                        </div>
+
+                        <ul class="hc-list">
+                            <li>
+                                <div class="icon">
+                                    <img src="/assets/icons/clock.png" alt="" />
+                                </div>
+                                <div class="info">
+                                    <strong>Hours & Directions</strong><span>Click here to get direction</span>
+                                </div>
+                                <div class="side-arrow">
+                                    <img src="/assets/icons/CaretRight.svg" alt="" />
+                                </div>
+                            </li>
+                            <li>
+                                <div class="icon">
+                                    <img src="/assets/icons/ticket.png" alt="" />
+                                </div>
+                                <div class="info">
+                                    <strong>Purchase Your Ticket</strong><span>Lets book your lookout ticket</span>
+                                </div>
+                                <div class="side-arrow">
+                                    <img src="/assets/icons/CaretRight.svg" alt="" />
+                                </div>
+                            </li>
+                            <li>
+                                <div class="icon">
+                                    <img src="/assets/icons/idea.png" alt="" />
+                                </div>
+                                <div class="info">
+                                    <strong>Know Before You Go</strong><span>know more about the place</span>
+                                </div>
+                                <div class="side-arrow">
+                                    <img src="/assets/icons/CaretRight.svg" alt="" />
+                                </div>
+                            </li>
+                        </ul>
+                    </aside>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- =====HERO SECTION OVER===== -->
+
+    <!-- =====SECTION-2 ===== -->
+    <section class="offerings">
+        <div class="canvas">
+            <div class="offerings-wrap">
+                <div class="offerings-head">
+                    <span class="eyebrow">OUR OFFERINGS</span>
+                    <h2>See It All From Here</h2>
+                </div>
+
+                <div class="offerings-cards">
+                    <!-- Card 1 -->
+                    <div class="off-card img1">
+                        <div class="off-overlay">
+                            <div class="off-content">
+                                <div class="off-sub-content">
+                                    <h3>Breath­taking Views</h3>
+                                    <p>
+                                        See stunning Vancouver like never before from our 360°
+                                        observation deck…
+                                    </p>
+                                </div>
+                                <div class="off-cta" aria-label="Open">
+                                    <img src="/assets/icons/CaretRightBlack.svg" alt="" />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="off-card img2">
+                        <div class="off-content">
+                            <div class="off-sub-content">
+
+                                <h3>Private Rentals</h3>
+                                <p>
+                                    Reach the top in just 40 seconds aboard our smooth, glass-walled
+                                    elevators…
+                                </p>
+                            </div>
+                            <div class="off-cta" aria-label="Open">
+                                <img src="/assets/icons/CaretRightBlack.svg" alt="" />
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="off-card img3">
+                        <div class="off-content">
+                            <div class="off-sub-content">
+
+                                <h3>Audio Tour</h3>
+                                <p>
+                                    Reach the top in just 40 seconds aboard our smooth, glass-walled
+                                    elevators…
+                                </p>
+                            </div>
+                            <div class="off-cta">
+                                <img src="/assets/icons/CaretRightBlack.svg" alt="" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- =====SECTION-2 OVER===== -->
+
+    <!-- SECTION 3: -->
+    <section class="section-lookout">
+        <div class="canvas">
+            <div class="lookout-inner">
+                <div class="lookout-title lookout-title--sticky">
+                    <img src="/assets/images/home/logo - menu items.svg" alt="" />
+                </div>
+
+                <div class="lookout-card" id="lookoutCard">
+                    <div class="lookout-left">
+                        <p class="lookout-text">
+                            Take a ride in a glass elevator to enjoy sweeping views of Vancouver, including Stanley
+                            Park, historic Gastown, the North Shore Mountains, and the bustling downtown core. Vancouver
+                            Lookout has long been an iconic feature of the city’s skyline, offering visitors a unique
+                            perspective of the urban and natural beauty that surrounds the city.
+                        </p>
+
+                        <div class="lookout-stats">
+                            <div class="stat">
+                                <h2>168m</h2>
+                                <p>Glass elevator ride</p>
+                            </div>
+                            <div class="stat">
+                                <h2>360°</h2>
+                                <p>Panoramic sights</p>
+                            </div>
+                            <div class="stat">
+                                <h2>1977</h2>
+                                <p>Iconic feature</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lookout-right">
+                        <img src="/assets/images/home/sec3_right.png" alt="Vancouver Lookout" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====SECTION 4 - MUST VISIT ===== -->
+    <!-- <section class="must-visit">
+
+        <div class="mv-wrap">
+            <div class="mv-head">
+                <span class="mv-eyebrow">MUST VISIT</span>
+                <h2 class="mv-title">Best Views of Vancouver</h2>
+            </div>
+
+            <div class="mv-logos">
+                <div class="mv-logo">
+                    <img src="assets/images/home/view1.png" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view2.jpg" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view3.jpg" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view4.jpg" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view5.png" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view6.png" alt="" />
+                </div>
+
+                <div class="mv-logo">
+                    <img src="assets/images/home/view1.png" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view2.jpg" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view3.jpg" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view4.jpg" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view5.png" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view6.png" alt="" />
+                </div>
+
+                <div class="mv-logo">
+                    <img src="assets/images/home/view1.png" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view2.jpg" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view3.jpg" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view4.jpg" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view5.png" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view6.png" alt="" />
+                </div>
+            </div>
+        </div>
+    </section>
+ 
+    <section class="must-visit-mobile">
+        <div class="mv-wrap-m">
+            <div class="mv-head-m">
+                <span class="mv-eyebrow-m">MUST VISIT</span>
+                <h2 class="mv-title-m">Best Views Of Vancouver</h2>
+            </div>
+
+            <div class="mv-logos-m">
+                <div class="mv-track-m">
+                    <div class="mv-logo-m"><img src="assets/images/home/view1.png" alt=""></div>
+                    <div class="mv-logo-m"><img src="assets/images/home/view2.jpg" alt=""></div>
+                    <div class="mv-logo-m"><img src="assets/images/home/view3.jpg" alt=""></div>
+                    <div class="mv-logo-m"><img src="assets/images/home/view4.jpg" alt=""></div>
+                    <div class="mv-logo-m"><img src="assets/images/home/view5.png" alt=""></div>
+                    <div class="mv-logo-m"><img src="assets/images/home/view6.png" alt=""></div>
+
+                    <div class="mv-logo-m"><img src="assets/images/home/view1.png" alt=""></div>
+                    <div class="mv-logo-m"><img src="assets/images/home/view2.jpg" alt=""></div>
+                    <div class="mv-logo-m"><img src="assets/images/home/view3.jpg" alt=""></div>
+                    <div class="mv-logo-m"><img src="assets/images/home/view4.jpg" alt=""></div>
+                    <div class="mv-logo-m"><img src="assets/images/home/view5.png" alt=""></div>
+                    <div class="mv-logo-m"><img src="assets/images/home/view6.png" alt=""></div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- ===== Desktop version ===== -->
+    <section class="must-visit">
+        <div class="mv-wrap">
+            <div class="mv-head">
+                <span class="mv-eyebrow">MUST VISIT</span>
+                <h2 class="mv-title">Best Views of Vancouver</h2>
+            </div>
+
+            <div class="mv-logos">
+                <div class="mv-logo">
+                    <img src="assets/images/home/view1.png" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view2.jpg" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view3.jpg" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view4.jpg" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view5.png" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view6.png" alt="" />
+                </div>
+
+                <div class="mv-logo">
+                    <img src="assets/images/home/view1.png" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view2.jpg" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view3.jpg" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view4.jpg" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view5.png" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view6.png" alt="" />
+                </div>
+
+                <div class="mv-logo">
+                    <img src="assets/images/home/view1.png" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view2.jpg" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view3.jpg" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view4.jpg" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view5.png" alt="" />
+                </div>
+                <div class="mv-logo">
+                    <img src="assets/images/home/view6.png" alt="" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Mobile version ===== -->
+    <section class="must-visit-mobile">
+        <div class="mv-wrap-m">
+            <div class="mv-head-m">
+                <span class="mv-eyebrow-m">MUST VISIT</span>
+                <h2 class="mv-title-m">Best Views Of Vancouver</h2>
+            </div>
+
+            <div class="mv-logos-m">
+                <div class="mv-track-m">
+                    <!-- set 1 -->
+                    <div class="set_1">
+                        <div class="mv-logo-m"><img src="assets/images/home/view1.png" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view2.jpg" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view3.jpg" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view4.jpg" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view5.png" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view6.png" alt=""></div>
+                        <!-- infinite -->
+                        <div class="mv-logo-m"><img src="assets/images/home/view2.jpg" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view4.jpg" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view3.jpg" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view6.png" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view5.png" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view1.png" alt=""></div>
+                        <!-- infinite -->
+                        <div class="mv-logo-m"><img src="assets/images/home/view2.jpg" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view3.jpg" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view4.jpg" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view5.png" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view6.png" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view1.png" alt=""></div>
+                    </div>
+                    <div class="set_2">
+                        <!-- infinite -->
+                        <div class="mv-logo-m"><img src="assets/images/home/view2.jpg" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view5.png" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view3.jpg" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view1.png" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view6.png" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view4.jpg" alt=""></div>
+                        <!-- infinite -->
+                        <div class="mv-logo-m"><img src="assets/images/home/view2.jpg" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view1.png" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view4.jpg" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view3.jpg" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view6.png" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view5.png" alt=""></div>
+
+                        <div class="mv-logo-m"><img src="assets/images/home/view2.jpg" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view1.png" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view4.jpg" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view3.jpg" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view6.png" alt=""></div>
+                        <div class="mv-logo-m"><img src="assets/images/home/view5.png" alt=""></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION -5 VISITORS -->
+    <section class="t-section">
+        <div class="canvas">
+            <div class="t-wrap">
+                <div class="t-title">
+                    <span class="t-eyebrow">TESTIMONIALS</span>
+                    <h2 class="t-h2">Visitor's Experiences</h2>
+                </div>
+
+                <div class="t-slider">
+                    <div class="t-slide">
+                        <div class="t-row">
+                            <div class="t-photo">
+                                <img src="/assets/images/home/visitor_right.jpg" alt="Vancouver night view" />
+                            </div>
+
+                            <article class="t-card">
+                                <p class="t-quote">
+                                    This was an amazing way to see the entire city from the sky.
+                                    Loved being able to read all about the city's landmarks, see the
+                                    port and the skyline… this is a must-do for anyone visiting
+                                    Vancouver.
+                                </p>
+                                <div class="quote-image">
+                                    <p class="t-author">– Visitor from Australia</p>
+                                    <div><img src="/assets/icons/quotes.svg" alt="" /></div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="t-slide">
+                        <div class="t-row">
+                            <div class="t-photo">
+                                <img src="/assets/images/home/visitor_right.jpg" alt="Vancouver night view" />
+                            </div>
+
+                            <article class="t-card">
+                                <p class="t-quote">
+                                    This was an amazing way to see the entire city from the sky.
+                                    Loved being able to read all about the city's landmarks, see the
+                                    port and the skyline… this is a must-do for anyone visiting
+                                    Vancouver.
+                                </p>
+                                <div class="quote-image">
+                                    <p class="t-author">– Visitor from Australia</p>
+                                    <img src="/assets/icons/quotes.svg" alt="" />
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="t-slide">
+                        <div class="t-row">
+                            <div class="t-photo">
+                                <img src="/assets/images/home/visitor_right.jpg" alt="Vancouver night view" />
+                            </div>
+
+                            <article class="t-card">
+                                <p class="t-quote">
+                                    This was an amazing way to see the entire city from the sky.
+                                    Loved being able to read all about the city's landmarks, see the
+                                    port and the skyline… this is a must-do for anyone visiting
+                                    Vancouver.
+                                </p>
+                                <div class="quote-image">
+                                    <p class="t-author">– Visitor from Australia</p>
+                                    <img src="/assets/icons/quotes.svg" alt="" />
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+
+                <img src="/assets/icons/visitor_lines.svg" alt="" class="linesx" />
+            </div>
+        </div>
+    </section>
+
+    <!-- VISITORS END -->
+
+    <!-- SECTION-6 ACCORDING SECTION -->
+
+    <section class="faq">
+        <div class="canvas">
+            <div class="faq__inner">
+                <div class="title-sec">
+                    <div class="faq__eyebrow">Frequently Asked Questions</div>
+                    <h1 class="faq__title">Everything You Need to Know</h1>
+                </div>
+
+                <div class="faq__list">
+                    <div class="faq-row">
+                        <details class="faq-item faq-item--lead" open>
+                            <summary class="faq-item_summary">
+                                What is the Vancouver Lookout?
+                            </summary>
+                            <div class="faq-item_content" data-animate>
+                                Vancouver Lookout is an observation tower offering panoramic
+                                views of the city, mountains, and ocean from a glass elevator
+                                ride to the top.
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="faq-row">
+                        <details class="faq-item">
+                            <summary class="faq-item_summary">
+                                How high is the Vancouver Lookout?
+                            </summary>
+                            <div class="faq-item_content" data-animate>
+                                The tower stands approximately 168 meters above street level
+                                at its viewing deck.
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="faq-row">
+                        <details class="faq-item">
+                            <summary class="faq-item_summary">
+                                When was the Vancouver Lookout established?
+                            </summary>
+                            <div class="faq-item_content" data-animate>
+                                It opened in 1977 as part of the Harbour Centre complex.
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="faq-row">
+                        <details class="faq-item">
+                            <summary class="faq-item_summary">
+                                Are there any special experiences available?
+                            </summary>
+                            <div class="faq-item_content" data-animate>
+                                Seasonal events and guided highlights are offered; check the
+                                venue’s schedule for current options.
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="faq-row">
+                        <details class="faq-item">
+                            <summary class="faq-item_summary">
+                                Is the Vancouver Lookout accessible?
+                            </summary>
+                            <div class="faq-item_content" data-animate>
+                                Yes—elevators, accessible washrooms, and wide pathways are
+                                provided for a smoother visit.
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="faq_cta">
+                    <a class="pill" href="#" aria-label="View all frequently asked questions">
+                        View All Frequently Asked Questions
+                        <img src="/assets/icons/Arrow Right Up.svg" alt="rightUp" />
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACCORDING SECTION END -->
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="canvas">
+            <div class="footer-card">
+                <div class="footer-inner">
+                    <div class="footer-wrapper">
+                        <div class="footer-left">
+                            <div class="f-brand">
+                                <img src="assets/images/home/footer_logo.svg" alt="Vancouver Lookout" />
+                            </div>
+                            <div class="main-block">
+                                <div class="f-block">
+                                    <span class="f-label">EMAIL</span>
+                                    <a class="f-link"
+                                        href="mailto:info@vancouverlookout.com">info@vancouverlookout.com</a>
+                                </div>
+
+                                <div class="f-block">
+                                    <span class="f-label">SUPPORT</span>
+                                    <a class="f-link"
+                                        href="mailto:ticketsupport@vancouverlookout.com">ticketsupport@vancouverlookout.com</a>
+                                </div>
+
+                                <div class="f-block">
+                                    <span class="f-label">ADDRESS</span>
+                                    <p class="f-text">
+                                        555 West Hastings Street,<br />
+                                        Vancouver, BC V6B 4N6, Canada
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="f-social">
+
+                                <img src="/assets/icons/FacebookLogo.svg" alt="fblogo" />
+                                <img src="/assets/icons/InstagramLogo.svg" alt="InstaLogo" />
+
+                            </div>
+                        </div>
+
+                        <div class="footer-right">
+                            <a
+                                href="https://www.google.com/maps/place/Vancouver+Lookout/@49.2849182,-123.1122284,568m/data=!3m2!1e3!4b1!4m6!3m5!1s0x5486717860aced7d:0x50dd6fe331e37ba1!8m2!3d49.2849182!4d-123.1122284!16s%2Fg%2F1tfv070d?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D">
+                                <picture>
+                                    <source media="(max-width: 767px)"
+                                        srcset="/assets/images/footer/Footer_map_mobile.png">
+                                    <img src="/assets/images/footer/Footer_map.svg" alt="Footer_map">
+                                </picture>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <a href="#" class="f-legal">Privacy &amp; Policy</a>
+                        <span class="f-copy">Copyright © 2025 Vancouver Lookout. All rights reserved.</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        </div>
+    </footer>
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+            const faqItems = document.querySelectorAll(".faq-item");
+
+            faqItems.forEach(item => {
+                item.addEventListener("toggle", function () {
+                    if (item.open) {
+                        // Close all others when one opens
+                        faqItems.forEach(otherItem => {
+                            if (otherItem !== item) {
+                                otherItem.removeAttribute("open");
+                            }
+                        });
+                    }
+                });
+            });
+
+            // Optional: make the first one open by default
+            if (faqItems.length > 0) {
+                faqItems[0].setAttribute("open", "");
+            }
+        });
+
+        // mobile -- nav
+
+        const menuToggle = document.getElementById("menuToggle");
+        const closeMenu = document.getElementById("closeMenu");
+        const mobileNav = document.getElementById("mobileNav");
+
+        menuToggle.addEventListener("click", () => {
+            mobileNav.classList.add("active");
+        });
+
+        closeMenu.addEventListener("click", () => {
+            mobileNav.classList.remove("active");
+        });
+
+        // mobile -- nav
+
+
+        const section = document.querySelector(".section-lookout");
+        const card = section.querySelector(".lookout-card");
+
+        window.addEventListener("scroll", () => {
+            const secRect = section.getBoundingClientRect();
+            const cardRect = card.getBoundingClientRect();
+            const viewH = window.innerHeight;
+
+            const inView = secRect.top < viewH * 0.7 && secRect.bottom > viewH * 0.25;
+            const covered = cardRect.top < 160; if (inView && !covered) {
+                section.classList.add("active");
+                section.classList.remove("covered");
+            } else if (inView && covered) {
+                section.classList.add("covered");
+                section.classList.remove("active");
+            } else { section.classList.remove("active", "covered"); }
+        });
+        jQuery(document).ready(function ($) {
+            // $('.mv-logos').slick({
+            //     slidesToShow: 6, slidesToScroll: 1, infinite:
+            //         true, autoplay: true, autoplaySpeed: 0, speed: 4000, cssEase: 'linear', arrows: false, dots: false,
+            //     pauseOnHover: false, variableWidth: true, centerMode: false, swipe: false, touchMove: false
+            // });
+
+            $('.mv-logos').on('click dblclick mousedown touchstart', function (e) {
+                e.preventDefault();
+                $(this).slick('slickPlay');
+            });
+            $('.mv-logos').slick({
+                slidesToShow: 6,
+                slidesToScroll: 1,
+                infinite: true,
+                autoplay: true,
+                autoplaySpeed: 0,
+                speed: 4000,
+                cssEase: 'linear',
+                arrows: false,
+                dots: false,
+                pauseOnHover: false,
+                variableWidth: true,
+                centerMode: false,
+                swipe: false,
+                touchMove: false
+            });
+
+            $('.mv-logos').on('click dblclick mousedown touchstart', function (e) {
+                e.preventDefault();
+                $(this).slick('slickPlay');
+            });
+
+            $('.t-slider').slick({
+                slidesToShow: 1, slidesToScroll: 1, infinite: true, autoplay: false, arrows: false,
+                dots: true, fade: true, cssEase: 'linear', customPaging: function (slider, i) {
+                    return '<span class="t-dot"></span>';
+                }
+            });
+        });
+
+        // faq
+        document.querySelectorAll("details.faq-item").forEach((faq) => {
+            faq.addEventListener("toggle", () => {
+                if (!faq.open) {
+                    faq.classList.add("is-closing");
+                    setTimeout(() => faq.classList.remove("is-closing"), 500);
+                }
+            });
+        });
+
+
+
+    </script>
+
+    <!-- <script>
+        document.querySelectorAll(".faq-item").forEach(faq => {
+            const summary = faq.querySelector("summary");
+            const content = faq.querySelector(".faq-item_content");
+
+            summary.addEventListener("click", (e) => {
+                e.preventDefault();
+
+                const isOpen = faq.hasAttribute("open");
+
+                if (!isOpen) {
+                    // -------- OPEN --------
+                    faq.setAttribute("open", "");
+                    content.style.maxHeight = content.scrollHeight + "px";
+
+                } else {
+                    // -------- CLOSE (jerk-free) --------
+
+                    // Lock the height before collapsing
+                    const fullHeight = content.scrollHeight;
+                    content.style.maxHeight = fullHeight + "px";
+
+                    // Animate to 0 on next frame
+                    requestAnimationFrame(() => {
+                        content.style.maxHeight = "0px";
+                    });
+
+                    // After animation ends → remove open
+                    content.addEventListener("transitionend", function end(e) {
+                        if (e.propertyName === "max-height") {
+                            faq.removeAttribute("open");
+                            content.style.maxHeight = "";
+                            content.removeEventListener("transitionend", end);
+                        }
+                    });
+                }
+            });
+        });
+    </script> -->
+
+
+    <script>
+        document.querySelectorAll(".faq-item").forEach((faq) => {
+            const summary = faq.querySelector("summary");
+            const content = faq.querySelector(".faq-item_content");
+
+            summary.addEventListener("click", (e) => {
+                e.preventDefault();
+
+                const isOpen = faq.hasAttribute("open");
+
+                if (!isOpen) {
+                    /* ----------- OPEN (Smooth, no jerk) ----------- */
+
+                    faq.setAttribute("open", "");
+
+                    // Cancel any running animation first
+                    content.style.transition = "none";
+
+                    // Start collapsed
+                    content.style.maxHeight = "0px";
+
+                    // Force browser to apply previous style
+                    content.offsetHeight;
+
+                    // Enable transition again
+                    content.style.transition = "max-height 0.45s ease";
+
+                    // Animate to full height
+                    content.style.maxHeight = content.scrollHeight + "px";
+
+                } else {
+                    /* ----------- CLOSE (Smooth always) ----------- */
+
+                    // Fix to current height so it doesn't jump
+                    const fullHeight = content.scrollHeight;
+
+                    content.style.transition = "none";
+                    content.style.maxHeight = fullHeight + "px";
+
+                    content.offsetHeight;
+
+                    // Re-enable transition
+                    content.style.transition = "max-height 0.45s ease";
+
+                    // Animate to 0
+                    content.style.maxHeight = "0px";
+
+                    // Remove open AFTER animation finishes
+                    content.addEventListener("transitionend", function end(e) {
+                        if (e.propertyName === "max-height") {
+                            faq.removeAttribute("open");
+                            content.style.maxHeight = "";
+                            content.removeEventListener("transitionend", end);
+                        }
+                    });
+                }
+            });
+        });
+    </script>
+
+
+</body>
+
+</html>

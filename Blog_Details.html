@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vancouver Lookout - Blog - Details</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&family=Manrope:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Poppins:wght@100&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Special+Gothic+Expanded+One&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/Blog_Detils_style.css">
+    <link rel="stylesheet" href="assets/css/Responsive/Home_responsive.css">
+    <link rel="stylesheet" href="/assets/css/Responsive/Blog_Detail_responsive.css">
+    <!-- <link rel="stylesheet" href="/assets/css/sub-page.css"> -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&family=Manrope:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Poppins:wght@100&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Special+Gothic+Expanded+One&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- 1) Top blue line: 1440×36 -->
+    <div class="topline">
+        <div class="canvas">
+            <p>OPEN 10AM TO 6PM (LAST ELEVATOR UP 5:30PM)</p>
+        </div>
+    </div>
+
+    <!-- 2) Header: 1440×80 -->
+    <header class="header">
+        <div class="canvas">
+            <div class="header-inner">
+                <div class="navwrap">
+                    <a class="brand" href="/Home.html">
+                        <img src="/assets/images/home/logo.svg" alt="Vancouver Lookout" />
+                    </a>
+
+                    <!-- Hamburger Btn -->
+                    <button class="menu-toggle" id="menuToggle">
+                        <img src="/assets/icons/hamburger.svg" alt="Menu" />
+                    </button>
+
+                    <nav class="nav_links">
+                        <a href="/About.html">About</a>
+                        <a href="/Hours.html">Plan Your Visit</a>
+                        <a href="/Event.html">Private Rentals</a>
+                        <a href="/Contact.html">Contact</a>
+                    </nav>
+                    <button class="buy" href="#">
+                        <span class="text">Buy Now</span>
+                        <span class="btn-img">
+                            <img src="/assets/icons/Arrow Right Up.svg" alt="" />
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Nav -->
+        <div class="mobile-nav" id="mobileNav">
+            <p class="mobile-hours">OPEN 10AM TO 6PM (LAST ELEVATOR UP 5:30PM)</p>
+            <div class="mobile-top">
+                <img src="/assets/images/home/logo.svg" alt="Vancouver Lookout" class="mobile-logo" />
+                <button class="close-btn" id="closeMenu">
+                    <img src="/assets/icons/hamburger_close.svg" alt="Close" />
+                </button>
+            </div>
+
+            <div class="mobile-menu-main">
+                <ul class="mobile-menu">
+                    <li class="dropdown">
+                        <a href="/About.html">ABOUT</a>
+                    </li>
+                    <li class="dropdown">
+                        <a href="/Hours.html">PLAN YOUR VISIT</a>
+                    </li>
+                    <li><a href="/Event.html">PRIVATE RENTALS</a></li>
+                    <li><a href="/Contact.html">CONTACT</a></li>
+                </ul>
+
+                <button class="buy mobile-buy">
+                    <span class="text">Buy Now</span>
+                    <span class="btn-img">
+                        <img src="/assets/icons/Arrow Right Up.svg" alt="" />
+                    </span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- SECTION 1  -->
+    <div class="canvas" id="blog-detail-canvas">
+        <section class="blog_detail_hero">
+            <div class="blog_detail_hero_image">
+                <img src="/assets/images/blog_details/blog_detail_hero.png" alt="Blog Detail Hero Image">
+            </div>
+        </section>
+    </div>
+    <!-- SECTION 1 OVER -->
+
+    <!-- SECTION 2 -->
+    <section class="page-container">
+        <div class="canvas">
+            <div class="page-container-inner">
+                <!-- LEFT BLOG CONTENT -->
+                <div class="blog-content">
+                    <div class="blog-cont-1">
+                        <p class="category">Food, Things To Do In Vancouver, Uncategorized</p>
+                        <h1 class="title">Vancouver’s Nightlife – 4 Great Bars</h1>
+
+                        <div class="discription">
+                            <p class="desc">
+                                Welcome to Vancouver! This gorgeous city has plenty to offer, such as beautiful scenery,
+                                lively
+                                shopping
+                                districts, historical landmarks, and an array of different restaurants to fit your
+                                tastes.
+                                Besides
+                                these
+                                amazing components that make up our beautiful city, Vancouver also has a dynamic and
+                                unique
+                                nightlife!
+                            </p>
+
+                            <p class="desc">While you are here, stay up to see what this city has to offer – from
+                                animated
+                                streets filled
+                                with
+                                music
+                                to the hustle and bustle of bars and nightclubs all over the downtown core.</p>
+                        </div>
+                    </div>
+                    <div class="blog-cont">
+                        <!-- IMAGE -->
+                        <div class="blog-det-img">
+                            <img src="/assets/images/blog_details/blog_det_sec2_img1.png" class="blog-image" alt="">
+                        </div>
+
+                        <!-- LOCATION BLOCK -->
+                        <div class="sub-blog-content">
+
+                            <h2 class="sub-title">Keefer Bar</h2>
+
+                            <div class="info-row">
+                                <div class="row-1">
+                                    <img src="/assets/icons/blog_details/Address.svg" alt=""><span>135 Keefer
+                                        Street</span>
+                                </div>
+                                <div class="row-2">
+                                    <img src="/assets/icons/blog_details/internet.svg"
+                                        alt=""><span>www.thekeeferbar.com</span>
+                                </div>
+                            </div>
+
+                            <p class="desc">
+                                Located in the heart of Chinatown, this bar offers a unique experience with their
+                                award-winning
+                                cocktails. Their bartenders have perfected the art of mixology and consistently sit
+                                among
+                                the
+                                most
+                                impressive in Downtown Vancouver.
+                            </p>
+                            <p class="desc" id="sec-desc">Having been nominated throughout the years as one of the best
+                                bars in Downtown and rated
+                                83rd
+                                best
+                                bar
+                                around the world in 2017, this place is sure to offer an experience like no other. The
+                                outside
+                                fireplace creates the perfect patio atmosphere and with their list of exclusive drinks,
+                                this
+                                bar
+                                is
+                                a
+                                must see if you are passing through Vancouver’s historic Chinatown!</p>
+
+                            <button class="btn">View open hours <img src="/assets/icons/Arrow Right Up.svg"
+                                    alt=""></button>
+
+                        </div>
+                    </div>
+                    <div class="blog-cont">
+                        <!-- SECOND IMAGE -->
+                        <div class="blog-det-img">
+                            <img src="/assets/images/blog_details/blog_det_sec2_img2.png" class="blog-image" alt="">
+                        </div>
+
+                        <!-- LOCATION BLOCK -->
+                        <div class="sub-blog-content">
+                            <h2 class="sub-title">Uva Wine Bar</h2>
+
+                            <div class="info-row">
+                                <div class="row-1">
+                                    <img src="/assets/icons/blog_details/Address.svg" alt=""><span>135 Keefer
+                                        Street</span>
+                                </div>
+                                <div class="row-2">
+                                    <img src="/assets/icons/blog_details/internet.svg"
+                                        alt=""><span>www.thekeeferbar.com</span>
+                                </div>
+
+                            </div>
+
+                            <p class="desc">
+                                Located in the heart of Chinatown, this bar offers a unique experience with their
+                                award-winning
+                                cocktails. Their bartenders have perfected the art of mixology and consistently sit
+                                among
+                                the
+                                most
+                                impressive in Downtown Vancouver.
+                            </p>
+                            <p class="desc" id="sec-desc">Having been nominated throughout the years as one of the best
+                                bars in Downtown and rated
+                                83rd
+                                best
+                                bar
+                                around the world in 2017, this place is sure to offer an experience like no other. The
+                                outside
+                                fireplace creates the perfect patio atmosphere and with their list of exclusive drinks,
+                                this
+                                bar
+                                is
+                                a
+                                must see if you are passing through Vancouver’s historic Chinatown!</p>
+                            <button class="btn">View open hours <img src="/assets/icons/Arrow Right Up.svg"
+                                    alt=""></button>
+                        </div>
+                    </div>
+                    <div class="blog-cont">
+                        <!-- THIRD IMAGE -->
+                        <div class="blog-det-img">
+                            <img src="/assets/images/blog_details/blog_det_sec2_img3.png" class="blog-image" alt="">
+                        </div>
+
+                        <!-- LOCATION BLOCK -->
+                        <div class="sub-blog-content">
+                            <h2 class="sub-title">Keefer Bar</h2>
+
+                            <div class="info-row">
+                                <div class="row-1">
+                                    <img src="/assets/icons/blog_details/Address.svg" alt=""><span>135 Keefer
+                                        Street</span>
+                                </div>
+                                <div class="row-2">
+                                    <img src="/assets/icons/blog_details/internet.svg"
+                                        alt=""><span>www.thekeeferbar.com</span>
+                                </div>
+
+                            </div>
+
+                            <p class="desc">
+                                Head to the end of Gastown, where you will find Six Acres situated in the Alabama
+                                Building.
+                                This
+                                authentic heritage bar offers a wide variety of beer and ale from around the world,
+                                as
+                                well
+                                as a
+                                stunning list of wines and cocktails to choose from. The rustic interior of this bar
+                                paired
+                                with
+                                classic
+                                share plates with surely have you coming back for a second visit!
+                            </p>
+                            <button class="btn">View open hours <img src="/assets/icons/Arrow Right Up.svg"
+                                    alt=""></button>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT SIDEBAR -->
+                <aside class="sidebar">
+                    <h3 class="sidebar-title">Related Blog</h3>
+                    <div class="sidebar-carousel">
+                        <div class="side-card">
+                            <img src="/assets/images/blog_details/related_blog_img1.png" alt="" class="blog-img">
+                            <p class="side-title">Vancouver’s Most Interesting Build...</p>
+                            <a href="#" class="read-more">READ MORE <img
+                                    src="/assets/icons/blog_details/Arrow Right Up.svg" alt=""></a>
+                        </div>
+
+                        <div class="side-card">
+                            <img src="/assets/images/blog_details/related_blog_img2.png" alt="" class="blog-img">
+                            <p class="side-title">Vancouver’s Nightlife-4 Great...</p>
+                            <a href="#" class="read-more">READ MORE <img
+                                    src="/assets/icons/blog_details/Arrow Right Up.svg" alt=""></a>
+
+                        </div>
+
+                        <div class="side-card">
+                            <img src="/assets/images/blog_details/related_blog_img3.png" alt="" class="blog-img">
+                            <p class="side-title">A Perfect Day in Vancouver...</p>
+                            <a href="#" class="read-more">READ MORE <img
+                                    src="/assets/icons/blog_details/Arrow Right Up.svg" alt=""></a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+            <div class="pagination">
+                <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M9.30223 7.44141L5.5813 11.1623M5.5813 11.1623L9.30223 14.8833M5.5813 11.1623L16.7441 11.1623"
+                        stroke="#777E91" stroke-width="1.39535" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <a class="active">1</a>
+                <a>2</a>
+                <a>3</a>
+                <a>4</a>
+                <a>5</a>
+                <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M13.0235 14.8842L16.7444 11.1632M16.7444 11.1632L13.0235 7.44232M16.7444 11.1632L5.58159 11.1632"
+                        stroke="black" stroke-width="1.39535" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </div>
+        </div>
+    </section>
+    <!-- SECTION 2 OVER -->
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="canvas">
+            <div class="footer-card">
+                <div class="footer-inner">
+                    <div class="footer-wrapper">
+                        <div class="footer-left">
+                            <div class="f-brand">
+                                <img src="assets/images/home/footer_logo.svg" alt="Vancouver Lookout" />
+                            </div>
+                            <div class="main-block">
+                                <div class="f-block">
+                                    <span class="f-label">EMAIL</span>
+                                    <a class="f-link"
+                                        href="mailto:info@vancouverlookout.com">info@vancouverlookout.com</a>
+                                </div>
+
+                                <div class="f-block">
+                                    <span class="f-label">SUPPORT</span>
+                                    <a class="f-link"
+                                        href="mailto:ticketsupport@vancouverlookout.com">ticketsupport@vancouverlookout.com</a>
+                                </div>
+
+                                <div class="f-block">
+                                    <span class="f-label">ADDRESS</span>
+                                    <p class="f-text">
+                                        555 West Hastings Street,<br />
+                                        Vancouver, BC V6B 4N6, Canada
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="f-social">
+
+                                <img src="/assets/icons/FacebookLogo.svg" alt="fblogo" />
+                                <img src="/assets/icons/InstagramLogo.svg" alt="InstaLogo" />
+
+                            </div>
+                        </div>
+
+                        <div class="footer-right">
+                            <a
+                                href="https://www.google.com/maps/place/Vancouver+Lookout/@49.2849182,-123.1122284,568m/data=!3m2!1e3!4b1!4m6!3m5!1s0x5486717860aced7d:0x50dd6fe331e37ba1!8m2!3d49.2849182!4d-123.1122284!16s%2Fg%2F1tfv070d?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D">
+                                <div class="map-img">
+                                    <picture>
+                                        <source media="(max-width: 767px)" srcset="/assets/images/footer/Footer_map_mobile.png">
+                                        <img src="/assets/images/footer/Footer_map.svg" alt="Footer_map">
+                                    </picture>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <a href="#" class="f-legal">Privacy &amp; Policy</a>
+                        <span class="f-copy">Copyright © 2025 Vancouver Lookout. All rights reserved.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </footer>
+    <!-- FOOTER OVER -->
+    <script>
+        // mobile -- nav
+
+        const menuToggle = document.getElementById("menuToggle");
+        const closeMenu = document.getElementById("closeMenu");
+        const mobileNav = document.getElementById("mobileNav");
+
+        menuToggle.addEventListener("click", () => {
+            mobileNav.classList.add("active");
+        });
+
+        closeMenu.addEventListener("click", () => {
+            mobileNav.classList.remove("active");
+        });
+
+        // mobile -- nav
+
+        document.addEventListener("DOMContentLoaded", () => {
+            const c = document.querySelector(".sidebar-carousel");
+            let cloned = false;
+            let autoScrollInterval;
+
+            function enableMobileCarousel() {
+                if (cloned) return;
+                c.innerHTML += c.innerHTML;
+                cloned = true;
+
+                let speed = 1;
+                function autoScroll() {
+                    c.scrollLeft += speed;
+                    if (c.scrollLeft >= c.scrollWidth / 2) {
+                        c.scrollLeft = 0;
+                    }
+                }
+                autoScrollInterval = setInterval(autoScroll, 20);
+            }
+
+            function disableMobileCarousel() {
+                clearInterval(autoScrollInterval);
+                if (cloned) {
+                    const cards = [...c.children];
+                    const half = cards.length / 2;
+                    c.innerHTML = "";
+                    for (let i = 0; i < half; i++) {
+                        c.appendChild(cards[i]);
+                    }
+                    cloned = false;
+                }
+                c.scrollLeft = 0;
+            }
+
+            function checkMode() {
+                if (window.innerWidth <= 1024) {
+                    enableMobileCarousel();
+                } else {
+                    disableMobileCarousel();
+                }
+            }
+
+
+            checkMode();
+
+            window.addEventListener("resize", checkMode);
+        });
+    </script>
+</body>
+
+</html>

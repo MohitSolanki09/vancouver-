@@ -1,0 +1,1320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vancouver Lookout - Audio Tour</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&family=Manrope:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Poppins:wght@100&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Special+Gothic+Expanded+One&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/AudioTour_style.css">
+    <link rel="stylesheet" href="/assets/css/Responsive/Home_responsive.css">
+    <link rel="stylesheet" href="/assets/css/Responsive/Audio_Tour_responsive.css">
+    <link rel="stylesheet" href="/assets/css/Responsive/About_responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&family=Manrope:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Poppins:wght@100&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Special+Gothic+Expanded+One&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- 1) Top blue line: 1440×36 -->
+    <div class="topline">
+        <div class="canvas">
+            <p>OPEN 10AM TO 6PM (LAST ELEVATOR UP 5:30PM)</p>
+        </div>
+    </div>
+
+    <!-- 2) Header: 1440×80 -->
+    <header class="header">
+        <div class="canvas">
+            <div class="header-inner">
+                <div class="navwrap">
+                    <a class="brand" href="/Home.html">
+                        <img src="/assets/images/home/logo.svg" alt="Vancouver Lookout" />
+                    </a>
+
+                    <!-- Hamburger Btn -->
+                    <button class="menu-toggle" id="menuToggle">
+                        <img src="/assets/icons/hamburger.svg" alt="Menu" />
+                    </button>
+
+                    <nav class="nav_links">
+                        <a href="/About.html">About</a>
+                        <a href="/Hours.html">Plan Your Visit</a>
+                        <a href="/Event.html">Private Rentals</a>
+                        <a href="/Contact.html">Contact</a>
+                    </nav>
+                    <button class="buy" href="#">
+                        <span class="text">Buy Now</span>
+                        <span class="btn-img">
+                            <img src="/assets/icons/Arrow Right Up.svg" alt="" />
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Nav -->
+        <div class="mobile-nav" id="mobileNav">
+            <p class="mobile-hours">OPEN 10AM TO 6PM (LAST ELEVATOR UP 5:30PM)</p>
+            <div class="mobile-top">
+                <img src="/assets/images/home/logo.svg" alt="Vancouver Lookout" class="mobile-logo" />
+                <button class="close-btn" id="closeMenu">
+                    <img src="/assets/icons/hamburger_close.svg" alt="Close" />
+                </button>
+            </div>
+
+            <div class="mobile-menu-main">
+                <ul class="mobile-menu">
+                    <li class="dropdown">
+                        <a href="/About.html">ABOUT</a>
+                    </li>
+                    <li class="dropdown">
+                        <a href="/Hours.html">PLAN YOUR VISIT</a>
+                    </li>
+                    <li><a href="/Event.html">PRIVATE RENTALS</a></li>
+                    <li><a href="/Contact.html">CONTACT</a></li>
+                </ul>
+
+                <button class="buy mobile-buy">
+                    <span class="text">Buy Now</span>
+                    <span class="btn-img">
+                        <img src="/assets/icons/Arrow Right Up.svg" alt="" />
+                    </span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- =====HERO SECTION===== -->
+    <section class="audio_tour_hero">
+        <div class="canvas" id="audio-tour-canvas">
+            <div class="audio_tour_hero_image">
+                <div class="audio_tour_overlay">
+                    <div class="container">
+                        <div class="overlay-content">
+                            <h2>Elevate Your Story</h2>
+                            <p>Explore Vancouver from above with our self-guided audio tour — your pace, your language,
+                                your
+                                story</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- <div class="info-card-audio-tour">
+                <div class="info-item">
+                    <div class="info-item-img">
+                        <img src="/assets/icons/audiotour/clock.png" alt="">
+                    </div>
+                    <p>15 minute tours that can be paused and restarted</p>
+                </div>
+                <div class="info-item">
+                    <div class="info-item-img">
+                        <img src="/assets/icons/audiotour/headphone.png" alt="">
+                    </div>
+                    <p>Bring your own headset or ear pods to enjoy every moment.</p>
+                </div>
+                <div class="info-item">
+                    <div class="info-item-img">
+                        <img src="/assets/icons/audiotour/mini_headphone.png" alt="">
+                    </div>
+                    <p>Stream the tour right from your device and experience stories.</p>
+                </div>
+                <div class="info-item">
+                    <div class="info-item-img">
+                        <img src="/assets/icons/audiotour/wifi.png" alt="">
+                    </div>
+                    <p>Connect to our WiFi and make the most of your visit.</p>
+                </div>
+            </div> -->
+            <div class="stats-box audio-tour-stats">
+                <div class="stat-item">
+                    <div class="info-item-img">
+                        <img src="/assets/icons/audiotour/clock.png" alt="">
+                    </div>
+                    <p>15 minute tours that can be paused and restarted</p>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="stat-item">
+                    <div class="info-item-img">
+                        <img src="/assets/icons/audiotour/headphone.png" alt="">
+                    </div>
+                    <p>Bring your own headset or ear pods to enjoy every moment.</p>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="stat-item">
+                    <div class="info-item-img">
+                        <img src="/assets/icons/audiotour/mini_headphone.png" alt="">
+                    </div>
+                    <p>Stream the tour right from your device and experience stories.</p>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="stat-item">
+                    <div class="info-item-img">
+                        <img src="/assets/icons/audiotour/wifi.png" alt="">
+                    </div>
+                    <p>Connect to our WiFi and make the most of your visit.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =====HERO SECTION OVER===== -->
+    <!-- =====HERO SECTION OVER===== -->
+
+    <!-- SECTION 2 -->
+    <section class="audio-grid">
+        <div class="canvas">
+            <div class="audio-grid-inner">
+                <!-- CARD-1 -->
+                <div class="audio-card">
+                    <div class="left">
+                        <div class="play-btn" id="first"><i class="fa-solid fa-play"></i></div>
+                        <div class="text">
+                            <h3>Lookout Audio Tour English</h3>
+                            <p>Vancouver Lookout</p>
+                            <div class="stats">
+                                <span class="played"><i class="fa-solid fa-play"></i> 3.3k (Played)</span>
+                                <span class="sound"><i class="fa-brands fa-soundcloud"></i> SoundCloud</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="right">
+                        <div class="icons">
+                            <!-- <i class="fa-regular fa-heart"></i>
+                            <i class="fa-solid fa-share-nodes"></i> -->
+                            <svg width="22" height="19" viewBox="0 0 22 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.07239 17.0448C6.28073 14.9572 0.75 10.1847 0.75 5.8899C0.75 3.05121 2.83315 0.75 5.6975 0.75C7.18175 0.75 8.666 1.24475 10.645 3.22375C12.624 1.24475 14.1083 0.75 15.5925 0.75C18.4568 0.75 20.54 3.05121 20.54 5.8899C20.54 10.1847 15.0093 14.9572 12.2176 17.0448C11.2782 17.7472 10.0118 17.7472 9.07239 17.0448Z"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+
+                            <svg width="22" height="19" viewBox="0 0 22 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M8.04166 1.75H7C4.05372 1.75 2.58058 1.75 1.66529 2.62868C0.75 3.50736 0.75 4.92157 0.75 7.75V11.75C0.75 14.5784 0.75 15.9926 1.66529 16.8713C2.58058 17.75 4.05372 17.75 7 17.75H11.2066C14.1529 17.75 15.626 17.75 16.5413 16.8713C17.1343 16.302 17.3431 15.5079 17.4166 14.25"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M14.8127 4.25V1.10355C14.8127 0.90829 14.9776 0.75 15.181 0.75C15.2786 0.75 15.3723 0.78725 15.4414 0.85355L20.1735 5.39645C20.4094 5.62282 20.5418 5.92986 20.5418 6.25C20.5418 6.57014 20.4094 6.87718 20.1735 7.10355L15.4414 11.6464C15.3723 11.7128 15.2786 11.75 15.181 11.75C14.9776 11.75 14.8127 11.5917 14.8127 11.3964V8.25H11.7617C7.521 8.25 5.9585 11.75 5.9585 11.75V9.25C5.9585 6.48858 8.29035 4.25 11.1668 4.25H14.8127Z"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div class="audio-tour-img">
+                            <img src="/assets/icons/audiotour/card_1_logo.svg" class="audio-flag">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD-2 -->
+                <div class="audio-card">
+                    <div class="left">
+                        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+                        <div class="text">
+                            <h3>Lookout Audio Tour Português</h3>
+                            <p>Vancouver Lookout</p>
+                            <div class="stats">
+                                <span class="played"><i class="fa-solid fa-play"></i> 3.3k (Played)</span>
+                                <span class="sound"><i class="fa-brands fa-soundcloud"></i> SoundCloud</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="right">
+                        <div class="icons">
+                            <svg width="22" height="19" viewBox="0 0 22 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.07239 17.0448C6.28073 14.9572 0.75 10.1847 0.75 5.8899C0.75 3.05121 2.83315 0.75 5.6975 0.75C7.18175 0.75 8.666 1.24475 10.645 3.22375C12.624 1.24475 14.1083 0.75 15.5925 0.75C18.4568 0.75 20.54 3.05121 20.54 5.8899C20.54 10.1847 15.0093 14.9572 12.2176 17.0448C11.2782 17.7472 10.0118 17.7472 9.07239 17.0448Z"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+
+                            <svg width="22" height="19" viewBox="0 0 22 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M8.04166 1.75H7C4.05372 1.75 2.58058 1.75 1.66529 2.62868C0.75 3.50736 0.75 4.92157 0.75 7.75V11.75C0.75 14.5784 0.75 15.9926 1.66529 16.8713C2.58058 17.75 4.05372 17.75 7 17.75H11.2066C14.1529 17.75 15.626 17.75 16.5413 16.8713C17.1343 16.302 17.3431 15.5079 17.4166 14.25"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M14.8127 4.25V1.10355C14.8127 0.90829 14.9776 0.75 15.181 0.75C15.2786 0.75 15.3723 0.78725 15.4414 0.85355L20.1735 5.39645C20.4094 5.62282 20.5418 5.92986 20.5418 6.25C20.5418 6.57014 20.4094 6.87718 20.1735 7.10355L15.4414 11.6464C15.3723 11.7128 15.2786 11.75 15.181 11.75C14.9776 11.75 14.8127 11.5917 14.8127 11.3964V8.25H11.7617C7.521 8.25 5.9585 11.75 5.9585 11.75V9.25C5.9585 6.48858 8.29035 4.25 11.1668 4.25H14.8127Z"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div class="audio-tour-img">
+                            <img src="/assets/icons/audiotour/card_2_logo.svg" class="audio-flag">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD-3 -->
+                <div class="audio-card">
+                    <div class="left">
+                        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+                        <div class="text">
+                            <h3>Lookout Audio Tour Français</h3>
+                            <p>Vancouver Lookout</p>
+                            <div class="stats">
+                                <span class="played"><i class="fa-solid fa-play"></i> 3.3k (Played)</span>
+                                <span class="sound"><i class="fa-brands fa-soundcloud"></i> SoundCloud</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="right">
+                        <div class="icons">
+                            <svg width="22" height="19" viewBox="0 0 22 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.07239 17.0448C6.28073 14.9572 0.75 10.1847 0.75 5.8899C0.75 3.05121 2.83315 0.75 5.6975 0.75C7.18175 0.75 8.666 1.24475 10.645 3.22375C12.624 1.24475 14.1083 0.75 15.5925 0.75C18.4568 0.75 20.54 3.05121 20.54 5.8899C20.54 10.1847 15.0093 14.9572 12.2176 17.0448C11.2782 17.7472 10.0118 17.7472 9.07239 17.0448Z"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+
+                            <svg width="22" height="19" viewBox="0 0 22 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M8.04166 1.75H7C4.05372 1.75 2.58058 1.75 1.66529 2.62868C0.75 3.50736 0.75 4.92157 0.75 7.75V11.75C0.75 14.5784 0.75 15.9926 1.66529 16.8713C2.58058 17.75 4.05372 17.75 7 17.75H11.2066C14.1529 17.75 15.626 17.75 16.5413 16.8713C17.1343 16.302 17.3431 15.5079 17.4166 14.25"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M14.8127 4.25V1.10355C14.8127 0.90829 14.9776 0.75 15.181 0.75C15.2786 0.75 15.3723 0.78725 15.4414 0.85355L20.1735 5.39645C20.4094 5.62282 20.5418 5.92986 20.5418 6.25C20.5418 6.57014 20.4094 6.87718 20.1735 7.10355L15.4414 11.6464C15.3723 11.7128 15.2786 11.75 15.181 11.75C14.9776 11.75 14.8127 11.5917 14.8127 11.3964V8.25H11.7617C7.521 8.25 5.9585 11.75 5.9585 11.75V9.25C5.9585 6.48858 8.29035 4.25 11.1668 4.25H14.8127Z"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div class="audio-tour-img">
+                            <img src="/assets/icons/audiotour/card_3_logo.svg" class="audio-flag">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD-4 -->
+                <div class="audio-card">
+                    <div class="left">
+                        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+                        <div class="text">
+                            <h3>Lookout Audio Tour Punjabi</h3>
+                            <p>Vancouver Lookout</p>
+                            <div class="stats">
+                                <span class="played"><i class="fa-solid fa-play"></i> 3.3k (Played)</span>
+                                <span class="sound"><i class="fa-brands fa-soundcloud"></i> SoundCloud</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="right">
+                        <div class="icons">
+                            <svg width="22" height="19" viewBox="0 0 22 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.07239 17.0448C6.28073 14.9572 0.75 10.1847 0.75 5.8899C0.75 3.05121 2.83315 0.75 5.6975 0.75C7.18175 0.75 8.666 1.24475 10.645 3.22375C12.624 1.24475 14.1083 0.75 15.5925 0.75C18.4568 0.75 20.54 3.05121 20.54 5.8899C20.54 10.1847 15.0093 14.9572 12.2176 17.0448C11.2782 17.7472 10.0118 17.7472 9.07239 17.0448Z"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+
+                            <svg width="22" height="19" viewBox="0 0 22 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M8.04166 1.75H7C4.05372 1.75 2.58058 1.75 1.66529 2.62868C0.75 3.50736 0.75 4.92157 0.75 7.75V11.75C0.75 14.5784 0.75 15.9926 1.66529 16.8713C2.58058 17.75 4.05372 17.75 7 17.75H11.2066C14.1529 17.75 15.626 17.75 16.5413 16.8713C17.1343 16.302 17.3431 15.5079 17.4166 14.25"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M14.8127 4.25V1.10355C14.8127 0.90829 14.9776 0.75 15.181 0.75C15.2786 0.75 15.3723 0.78725 15.4414 0.85355L20.1735 5.39645C20.4094 5.62282 20.5418 5.92986 20.5418 6.25C20.5418 6.57014 20.4094 6.87718 20.1735 7.10355L15.4414 11.6464C15.3723 11.7128 15.2786 11.75 15.181 11.75C14.9776 11.75 14.8127 11.5917 14.8127 11.3964V8.25H11.7617C7.521 8.25 5.9585 11.75 5.9585 11.75V9.25C5.9585 6.48858 8.29035 4.25 11.1668 4.25H14.8127Z"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div class="audio-tour-img">
+                            <img src="/assets/icons/audiotour/card_4_logo.svg" class="audio-flag">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD-5 -->
+                <div class="audio-card">
+                    <div class="left">
+                        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+                        <div class="text">
+                            <h3>Lookout Audio Tour Deutsch</h3>
+                            <p>Vancouver Lookout</p>
+                            <div class="stats">
+                                <span class="played"><i class="fa-solid fa-play"></i> 3.3k (Played)</span>
+                                <span class="sound"><i class="fa-brands fa-soundcloud"></i> SoundCloud</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="right">
+                        <div class="icons">
+                            <svg width="22" height="19" viewBox="0 0 22 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.07239 17.0448C6.28073 14.9572 0.75 10.1847 0.75 5.8899C0.75 3.05121 2.83315 0.75 5.6975 0.75C7.18175 0.75 8.666 1.24475 10.645 3.22375C12.624 1.24475 14.1083 0.75 15.5925 0.75C18.4568 0.75 20.54 3.05121 20.54 5.8899C20.54 10.1847 15.0093 14.9572 12.2176 17.0448C11.2782 17.7472 10.0118 17.7472 9.07239 17.0448Z"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+
+                            <svg width="22" height="19" viewBox="0 0 22 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M8.04166 1.75H7C4.05372 1.75 2.58058 1.75 1.66529 2.62868C0.75 3.50736 0.75 4.92157 0.75 7.75V11.75C0.75 14.5784 0.75 15.9926 1.66529 16.8713C2.58058 17.75 4.05372 17.75 7 17.75H11.2066C14.1529 17.75 15.626 17.75 16.5413 16.8713C17.1343 16.302 17.3431 15.5079 17.4166 14.25"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M14.8127 4.25V1.10355C14.8127 0.90829 14.9776 0.75 15.181 0.75C15.2786 0.75 15.3723 0.78725 15.4414 0.85355L20.1735 5.39645C20.4094 5.62282 20.5418 5.92986 20.5418 6.25C20.5418 6.57014 20.4094 6.87718 20.1735 7.10355L15.4414 11.6464C15.3723 11.7128 15.2786 11.75 15.181 11.75C14.9776 11.75 14.8127 11.5917 14.8127 11.3964V8.25H11.7617C7.521 8.25 5.9585 11.75 5.9585 11.75V9.25C5.9585 6.48858 8.29035 4.25 11.1668 4.25H14.8127Z"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div class="audio-tour-img">
+                            <img src="/assets/icons/audiotour/card_5_logo.svg" class="audio-flag">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD-6 -->
+                <div class="audio-card">
+                    <div class="left">
+                        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+                        <div class="text">
+                            <h3>Lookout Audio Tour Chinese</h3>
+                            <p>Vancouver Lookout</p>
+                            <div class="stats">
+                                <span class="played"><i class="fa-solid fa-play"></i> 3.3k (Played)</span>
+                                <span class="sound"><i class="fa-brands fa-soundcloud"></i> SoundCloud</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="right">
+                        <div class="icons">
+                            <svg width="22" height="19" viewBox="0 0 22 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.07239 17.0448C6.28073 14.9572 0.75 10.1847 0.75 5.8899C0.75 3.05121 2.83315 0.75 5.6975 0.75C7.18175 0.75 8.666 1.24475 10.645 3.22375C12.624 1.24475 14.1083 0.75 15.5925 0.75C18.4568 0.75 20.54 3.05121 20.54 5.8899C20.54 10.1847 15.0093 14.9572 12.2176 17.0448C11.2782 17.7472 10.0118 17.7472 9.07239 17.0448Z"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+
+                            <svg width="22" height="19" viewBox="0 0 22 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M8.04166 1.75H7C4.05372 1.75 2.58058 1.75 1.66529 2.62868C0.75 3.50736 0.75 4.92157 0.75 7.75V11.75C0.75 14.5784 0.75 15.9926 1.66529 16.8713C2.58058 17.75 4.05372 17.75 7 17.75H11.2066C14.1529 17.75 15.626 17.75 16.5413 16.8713C17.1343 16.302 17.3431 15.5079 17.4166 14.25"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M14.8127 4.25V1.10355C14.8127 0.90829 14.9776 0.75 15.181 0.75C15.2786 0.75 15.3723 0.78725 15.4414 0.85355L20.1735 5.39645C20.4094 5.62282 20.5418 5.92986 20.5418 6.25C20.5418 6.57014 20.4094 6.87718 20.1735 7.10355L15.4414 11.6464C15.3723 11.7128 15.2786 11.75 15.181 11.75C14.9776 11.75 14.8127 11.5917 14.8127 11.3964V8.25H11.7617C7.521 8.25 5.9585 11.75 5.9585 11.75V9.25C5.9585 6.48858 8.29035 4.25 11.1668 4.25H14.8127Z"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div class="audio-tour-img">
+                            <img src="/assets/icons/audiotour/card_6_logo.svg" class="audio-flag">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD-7 -->
+                <div class="audio-card">
+                    <div class="left">
+                        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+                        <div class="text">
+                            <h3>Lookout Audio Tour Español</h3>
+                            <p>Vancouver Lookout</p>
+                            <div class="stats">
+                                <span class="played"><i class="fa-solid fa-play"></i> 3.3k (Played)</span>
+                                <span class="sound"><i class="fa-brands fa-soundcloud"></i> SoundCloud</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="right">
+                        <div class="icons">
+                            <svg width="22" height="19" viewBox="0 0 22 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.07239 17.0448C6.28073 14.9572 0.75 10.1847 0.75 5.8899C0.75 3.05121 2.83315 0.75 5.6975 0.75C7.18175 0.75 8.666 1.24475 10.645 3.22375C12.624 1.24475 14.1083 0.75 15.5925 0.75C18.4568 0.75 20.54 3.05121 20.54 5.8899C20.54 10.1847 15.0093 14.9572 12.2176 17.0448C11.2782 17.7472 10.0118 17.7472 9.07239 17.0448Z"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+
+                            <svg width="22" height="19" viewBox="0 0 22 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M8.04166 1.75H7C4.05372 1.75 2.58058 1.75 1.66529 2.62868C0.75 3.50736 0.75 4.92157 0.75 7.75V11.75C0.75 14.5784 0.75 15.9926 1.66529 16.8713C2.58058 17.75 4.05372 17.75 7 17.75H11.2066C14.1529 17.75 15.626 17.75 16.5413 16.8713C17.1343 16.302 17.3431 15.5079 17.4166 14.25"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M14.8127 4.25V1.10355C14.8127 0.90829 14.9776 0.75 15.181 0.75C15.2786 0.75 15.3723 0.78725 15.4414 0.85355L20.1735 5.39645C20.4094 5.62282 20.5418 5.92986 20.5418 6.25C20.5418 6.57014 20.4094 6.87718 20.1735 7.10355L15.4414 11.6464C15.3723 11.7128 15.2786 11.75 15.181 11.75C14.9776 11.75 14.8127 11.5917 14.8127 11.3964V8.25H11.7617C7.521 8.25 5.9585 11.75 5.9585 11.75V9.25C5.9585 6.48858 8.29035 4.25 11.1668 4.25H14.8127Z"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div class="audio-tour-img">
+                            <img src="/assets/icons/audiotour/card_7_logo.svg" class="audio-flag">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD-8 -->
+                <div class="audio-card">
+                    <div class="left">
+                        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+                        <div class="text">
+                            <h3>Lookout Audio Tour Japanese</h3>
+                            <p>Vancouver Lookout</p>
+                            <div class="stats">
+                                <span class="played"><i class="fa-solid fa-play"></i> 3.3k (Played)</span>
+                                <span class="sound"><i class="fa-brands fa-soundcloud"></i> SoundCloud</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="right">
+                        <div class="icons">
+                            <svg width="22" height="19" viewBox="0 0 22 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.07239 17.0448C6.28073 14.9572 0.75 10.1847 0.75 5.8899C0.75 3.05121 2.83315 0.75 5.6975 0.75C7.18175 0.75 8.666 1.24475 10.645 3.22375C12.624 1.24475 14.1083 0.75 15.5925 0.75C18.4568 0.75 20.54 3.05121 20.54 5.8899C20.54 10.1847 15.0093 14.9572 12.2176 17.0448C11.2782 17.7472 10.0118 17.7472 9.07239 17.0448Z"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+
+                            <svg width="22" height="19" viewBox="0 0 22 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M8.04166 1.75H7C4.05372 1.75 2.58058 1.75 1.66529 2.62868C0.75 3.50736 0.75 4.92157 0.75 7.75V11.75C0.75 14.5784 0.75 15.9926 1.66529 16.8713C2.58058 17.75 4.05372 17.75 7 17.75H11.2066C14.1529 17.75 15.626 17.75 16.5413 16.8713C17.1343 16.302 17.3431 15.5079 17.4166 14.25"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M14.8127 4.25V1.10355C14.8127 0.90829 14.9776 0.75 15.181 0.75C15.2786 0.75 15.3723 0.78725 15.4414 0.85355L20.1735 5.39645C20.4094 5.62282 20.5418 5.92986 20.5418 6.25C20.5418 6.57014 20.4094 6.87718 20.1735 7.10355L15.4414 11.6464C15.3723 11.7128 15.2786 11.75 15.181 11.75C14.9776 11.75 14.8127 11.5917 14.8127 11.3964V8.25H11.7617C7.521 8.25 5.9585 11.75 5.9585 11.75V9.25C5.9585 6.48858 8.29035 4.25 11.1668 4.25H14.8127Z"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div class="audio-tour-img">
+                            <img src="/assets/icons/audiotour/card_8_logo.svg" class="audio-flag">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD-9 -->
+                <div class="audio-card">
+                    <div class="left">
+                        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+                        <div class="text">
+                            <h3>Lookout Audio Tour Italiano</h3>
+                            <p>Vancouver Lookout</p>
+                            <div class="stats">
+                                <span class="played"><i class="fa-solid fa-play"></i> 3.3k (Played)</span>
+                                <span class="sound"><i class="fa-brands fa-soundcloud"></i> SoundCloud</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="right">
+                        <div class="icons">
+                            <svg width="22" height="19" viewBox="0 0 22 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.07239 17.0448C6.28073 14.9572 0.75 10.1847 0.75 5.8899C0.75 3.05121 2.83315 0.75 5.6975 0.75C7.18175 0.75 8.666 1.24475 10.645 3.22375C12.624 1.24475 14.1083 0.75 15.5925 0.75C18.4568 0.75 20.54 3.05121 20.54 5.8899C20.54 10.1847 15.0093 14.9572 12.2176 17.0448C11.2782 17.7472 10.0118 17.7472 9.07239 17.0448Z"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+
+                            <svg width="22" height="19" viewBox="0 0 22 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M8.04166 1.75H7C4.05372 1.75 2.58058 1.75 1.66529 2.62868C0.75 3.50736 0.75 4.92157 0.75 7.75V11.75C0.75 14.5784 0.75 15.9926 1.66529 16.8713C2.58058 17.75 4.05372 17.75 7 17.75H11.2066C14.1529 17.75 15.626 17.75 16.5413 16.8713C17.1343 16.302 17.3431 15.5079 17.4166 14.25"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M14.8127 4.25V1.10355C14.8127 0.90829 14.9776 0.75 15.181 0.75C15.2786 0.75 15.3723 0.78725 15.4414 0.85355L20.1735 5.39645C20.4094 5.62282 20.5418 5.92986 20.5418 6.25C20.5418 6.57014 20.4094 6.87718 20.1735 7.10355L15.4414 11.6464C15.3723 11.7128 15.2786 11.75 15.181 11.75C14.9776 11.75 14.8127 11.5917 14.8127 11.3964V8.25H11.7617C7.521 8.25 5.9585 11.75 5.9585 11.75V9.25C5.9585 6.48858 8.29035 4.25 11.1668 4.25H14.8127Z"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div class="audio-tour-img">
+                            <img src="/assets/icons/audiotour/card_9_logo.svg" class="audio-flag">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD-10 -->
+                <div class="audio-card">
+                    <div class="left">
+                        <div class="play-btn gray"><i class="fa-solid fa-play"></i></div>
+                        <div class="text">
+                            <h3>Lookout Audio Tour Korean</h3>
+                            <p>Vancouver Lookout</p>
+                            <div class="stats">
+                                <span class="played"><i class="fa-solid fa-play"></i> 3.3k (Played)</span>
+                                <span class="sound"><i class="fa-brands fa-soundcloud"></i> SoundCloud</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="right">
+                        <div class="icons">
+                            <svg width="22" height="19" viewBox="0 0 22 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.07239 17.0448C6.28073 14.9572 0.75 10.1847 0.75 5.8899C0.75 3.05121 2.83315 0.75 5.6975 0.75C7.18175 0.75 8.666 1.24475 10.645 3.22375C12.624 1.24475 14.1083 0.75 15.5925 0.75C18.4568 0.75 20.54 3.05121 20.54 5.8899C20.54 10.1847 15.0093 14.9572 12.2176 17.0448C11.2782 17.7472 10.0118 17.7472 9.07239 17.0448Z"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+
+                            <svg width="22" height="19" viewBox="0 0 22 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M8.04166 1.75H7C4.05372 1.75 2.58058 1.75 1.66529 2.62868C0.75 3.50736 0.75 4.92157 0.75 7.75V11.75C0.75 14.5784 0.75 15.9926 1.66529 16.8713C2.58058 17.75 4.05372 17.75 7 17.75H11.2066C14.1529 17.75 15.626 17.75 16.5413 16.8713C17.1343 16.302 17.3431 15.5079 17.4166 14.25"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M14.8127 4.25V1.10355C14.8127 0.90829 14.9776 0.75 15.181 0.75C15.2786 0.75 15.3723 0.78725 15.4414 0.85355L20.1735 5.39645C20.4094 5.62282 20.5418 5.92986 20.5418 6.25C20.5418 6.57014 20.4094 6.87718 20.1735 7.10355L15.4414 11.6464C15.3723 11.7128 15.2786 11.75 15.181 11.75C14.9776 11.75 14.8127 11.5917 14.8127 11.3964V8.25H11.7617C7.521 8.25 5.9585 11.75 5.9585 11.75V9.25C5.9585 6.48858 8.29035 4.25 11.1668 4.25H14.8127Z"
+                                    stroke="#777E91" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div class="audio-tour-img">
+                            <img src="/assets/icons/audiotour/card_10_logo.svg" class="audio-flag">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- SECTION 2 OVER -->
+
+    <!-- SECTION -3 VISITORS -->
+    <section class="t-section">
+        <div class="canvas">
+            <div class="t-wrap">
+                <div class="t-title">
+                    <span class="t-eyebrow">TESTIMONIALS</span>
+                    <h2 class="t-h2">Visitor's Experiences</h2>
+                </div>
+
+                <div class="t-slider">
+                    <div class="t-slide">
+                        <div class="t-row">
+                            <div class="t-photo">
+                                <img src="/assets/images/home/visitor_right.jpg" alt="Vancouver night view" />
+                            </div>
+
+                            <article class="t-card">
+                                <p class="t-quote">
+                                    This was an amazing way to see the entire city from the sky.
+                                    Loved being able to read all about the city's landmarks, see the
+                                    port and the skyline… this is a must-do for anyone visiting
+                                    Vancouver.
+                                </p>
+                                <div class="quote-image">
+                                    <p class="t-author">– Visitor from Australia</p>
+                                    <div><img src="/assets/icons/quotes.svg" alt="" /></div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="t-slide">
+                        <div class="t-row">
+                            <div class="t-photo">
+                                <img src="/assets/images/home/visitor_right.jpg" alt="Vancouver night view" />
+                            </div>
+
+                            <article class="t-card">
+                                <p class="t-quote">
+                                    This was an amazing way to see the entire city from the sky.
+                                    Loved being able to read all about the city's landmarks, see the
+                                    port and the skyline… this is a must-do for anyone visiting
+                                    Vancouver.
+                                </p>
+                                <div class="quote-image">
+                                    <p class="t-author">– Visitor from Australia</p>
+                                    <img src="/assets/icons/quotes.svg" alt="" />
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="t-slide">
+                        <div class="t-row">
+                            <div class="t-photo">
+                                <img src="/assets/images/home/visitor_right.jpg" alt="Vancouver night view" />
+                            </div>
+
+                            <article class="t-card">
+                                <p class="t-quote">
+                                    This was an amazing way to see the entire city from the sky.
+                                    Loved being able to read all about the city's landmarks, see the
+                                    port and the skyline… this is a must-do for anyone visiting
+                                    Vancouver.
+                                </p>
+                                <div class="quote-image">
+                                    <p class="t-author">– Visitor from Australia</p>
+                                    <img src="/assets/icons/quotes.svg" alt="" />
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+
+                <img src="/assets/icons/visitor_lines.svg" alt="" class="linesx" />
+            </div>
+        </div>
+    </section>
+    <!-- SECTION 3 OVER -->
+
+
+    <!-- SECTION 4  -->
+    <section class="faq">
+        <div class="canvas">
+            <div class="faq__inner">
+                <div class="title-sec">
+                    <div class="faq__eyebrow">Frequently Asked Questions</div>
+                    <h1 class="faq__title">Everything You Need to Know</h1>
+                </div>
+
+                <div class="faq__list">
+                    <div class="faq-row">
+                        <details class="faq-item faq-item--lead" open>
+                            <summary class="faq-item_summary">
+                                What is the Vancouver Lookout?
+                            </summary>
+                            <div class="faq-item_content">
+                                Vancouver Lookout is an observation tower offering panoramic
+                                views of the city, mountains, and ocean from a glass elevator
+                                ride to the top.
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="faq-row">
+                        <details class="faq-item">
+                            <summary class="faq-item_summary">
+                                How high is the Vancouver Lookout?
+                            </summary>
+                            <div class="faq-item_content">
+                                The tower stands approximately 168 meters above street level
+                                at its viewing deck.
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="faq-row">
+                        <details class="faq-item">
+                            <summary class="faq-item_summary">
+                                When was the Vancouver Lookout established?
+                            </summary>
+                            <div class="faq-item_content">
+                                It opened in 1977 as part of the Harbour Centre complex.
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="faq-row">
+                        <details class="faq-item">
+                            <summary class="faq-item_summary">
+                                Are there any special experiences available?
+                            </summary>
+                            <div class="faq-item_content">
+                                Seasonal events and guided highlights are offered; check the
+                                venue’s schedule for current options.
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="faq-row">
+                        <details class="faq-item">
+                            <summary class="faq-item_summary">
+                                Is the Vancouver Lookout accessible?
+                            </summary>
+                            <div class="faq-item_content">
+                                Yes—elevators, accessible washrooms, and wide pathways are
+                                provided for a smoother visit.
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="faq_cta">
+                    <a class="pill" href="#" aria-label="View all frequently asked questions">
+                        View All Frequently Asked Questions
+                        <img src="/assets/icons/Arrow Right Up.svg" alt="rightUp" />
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- SECTION 4 OVER -->
+
+    <!-- SEC 5 START -->
+    <!-- <section class="social-section">
+        <div class="canvas">
+            <div class="social-inner">
+                <div class="social-header">
+                    <h2>
+                        Share your <span>Vancouver view</span> <br>from above with everyone
+                    </h2>
+
+                    <p class="tagline">
+                        TAG US @VANCOUVERLOOKOUT — <strong>#SEEITALLFROMHERE</strong>
+                    </p>
+
+                    <button class="social-btn">
+                        <p>
+                            Let's See Your View
+                        </p>
+                        <img src="/assets/icons/Arrow Right Up.svg" alt="">
+                    </button>
+                </div>
+
+                <div class="scroll-wrapper">
+                    <img src="/assets/icons/audiotour/card_1_logo.svg" class="flag flag1">
+                    <img src="/assets/icons/audiotour/card_2_logo.svg" class="flag flag2">
+                    <img src="/assets/icons/audiotour/card_3_logo.svg" class="flag flag3">
+                    <img src="/assets/icons/audiotour/card_4_logo.svg" class="flag flag4">
+                    <div class="fade fade-left"></div>
+                    <div class="scroll-row">
+                        <img src="/assets/images/about/view_slider1_img.jpg" class="side-img" />
+                        <img src="/assets/images/about/view_slider2_img.jpg" class="side-img " />
+                        <img src="/assets/images/about/view_slider3_img.jpg" class="side-img" />
+                        <img src="/assets/images/about/view_slider4_img.jpg" class="side-img" />
+                        <img src="/assets/images/about/view_slider5_img.jpg" class="side-img" />
+                      
+                        <img src="/assets/images/about/view_slider1_img.jpg" class="side-img" />
+                        <img src="/assets/images/about/view_slider2_img.jpg" class="side-img " />
+                        <img src="/assets/images/about/view_slider3_img.jpg" class="side-img" />
+                        <img src="/assets/images/about/view_slider4_img.jpg" class="side-img" />
+                        <img src="/assets/images/about/view_slider5_img.jpg" class="side-img" />
+                    </div>
+                    <div class="fade fade-right"></div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- <section class="social-section">
+        <div class="canvas">
+            <div class="social-inner">
+
+                <div class="social-header">
+                    <h2>
+                        Share your <span>Vancouver view</span> <br>from above with everyone
+                    </h2>
+
+                    <p class="tagline">
+                        TAG US @VANCOUVERLOOKOUT — <strong>#SEEITALLFROMHERE</strong>
+                    </p>
+
+                    <button class="social-btn">
+                        <p>Let's See Your View</p>
+                        <img src="/assets/icons/Arrow Right Up.svg" alt="">
+                    </button>
+                </div>
+
+                <div class="carousel-wrapper">
+
+              
+                    <img src="/assets/icons/audiotour/card_1_logo.svg" class="flag flag1">
+                    <img src="/assets/icons/audiotour/card_2_logo.svg" class="flag flag2">
+                    <img src="/assets/icons/audiotour/card_3_logo.svg" class="flag flag3">
+                    <img src="/assets/icons/audiotour/card_4_logo.svg" class="flag flag4">
+
+                    <div class="fade fade-left"></div>
+
+                  
+                    <div class="carousel-track">
+                        <div class="item"><img src="/assets/images/about/view_slider1_img.jpg" /></div>
+                        <div class="item"><img src="/assets/images/about/view_slider2_img.jpg" /></div>
+                        <div class="item"><img src="/assets/images/about/view_slider3_img.jpg" /></div>
+                        <div class="item"><img src="/assets/images/about/view_slider4_img.jpg" /></div>
+                        <div class="item"><img src="/assets/images/about/view_slider5_img.jpg" /></div>
+
+                   
+                        <div class="item"><img src="/assets/images/about/view_slider1_img.jpg" /></div>
+                        <div class="item"><img src="/assets/images/about/view_slider2_img.jpg" /></div>
+                        <div class="item"><img src="/assets/images/about/view_slider3_img.jpg" /></div>
+                        <div class="item"><img src="/assets/images/about/view_slider4_img.jpg" /></div>
+                        <div class="item"><img src="/assets/images/about/view_slider5_img.jpg" /></div>
+                    </div>
+
+                    <div class="fade fade-right"></div>
+                </div>
+
+            </div>
+        </div>
+    </section> -->
+    <div class="social">
+        <div class="social-header">
+            <h2>
+                Share your <span>Vancouver view</span> from above with everyone
+            </h2>
+
+            <p class="tagline">
+                TAG US @VANCOUVERLOOKOUT — <strong>#SEEITALLFROMHERE</strong>
+            </p>
+
+            <button class="social-btn">
+                <p>
+                    Let's See Your View
+                </p>
+                <img src="/assets/icons/Arrow Right Up.svg" alt="">
+            </button>
+        </div>
+
+        <div class="slider-container">
+
+            <div class="mobile-frame">
+                <img src="/assets/images/about/mobile.png" alt>
+            </div>
+            <img src="/assets/icons/audiotour/card_1_logo.svg" class="flag flag1">
+            <img src="/assets/icons/audiotour/card_2_logo.svg" class="flag flag2">
+            <img src="/assets/icons/audiotour/card_3_logo.svg" class="flag flag3">
+            <img src="/assets/icons/audiotour/card_4_logo.svg" class="flag flag4">
+
+            <div class="slider-track" id="sliderTrack">
+
+                <!-- duplicated for infinite smooth loop -->
+                <div class="slide"><img src="/assets/images/about/view_slider1_img.jpg"></div>
+                <div class="slide"><img src="/assets/images/about/view_slider2_img.jpg"></div>
+                <div class="slide"><img src="/assets/images/about/view_slider3_img.jpg"></div>
+                <div class="slide"><img src="/assets/images/about/view_slider4_img.jpg"></div>
+                <div class="slide"><img src="/assets/images/about/view_slider5_img.jpg"></div>
+
+                <!-- duplicate again -->
+                <div class="slide"><img src="/assets/images/about/view_slider1_img.jpg"></div>
+                <div class="slide"><img src="/assets/images/about/view_slider2_img.jpg"></div>
+                <div class="slide"><img src="/assets/images/about/view_slider3_img.jpg"></div>
+                <div class="slide"><img src="/assets/images/about/view_slider4_img.jpg"></div>
+                <div class="slide"><img src="/assets/images/about/view_slider5_img.jpg"></div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- SEC 5 OVER -->
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="canvas">
+            <div class="footer-card">
+                <div class="footer-inner">
+                    <div class="footer-wrapper">
+                        <div class="footer-left">
+                            <div class="f-brand">
+                                <img src="assets/images/home/footer_logo.svg" alt="Vancouver Lookout" />
+                            </div>
+                            <div class="main-block">
+                                <div class="f-block">
+                                    <span class="f-label">EMAIL</span>
+                                    <a class="f-link"
+                                        href="mailto:info@vancouverlookout.com">info@vancouverlookout.com</a>
+                                </div>
+
+                                <div class="f-block">
+                                    <span class="f-label">SUPPORT</span>
+                                    <a class="f-link"
+                                        href="mailto:ticketsupport@vancouverlookout.com">ticketsupport@vancouverlookout.com</a>
+                                </div>
+
+                                <div class="f-block">
+                                    <span class="f-label">ADDRESS</span>
+                                    <p class="f-text">
+                                        555 West Hastings Street,<br />
+                                        Vancouver, BC V6B 4N6, Canada
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="f-social">
+                                <img src="/assets/icons/FacebookLogo.svg" alt="fblogo" />
+                                <img src="/assets/icons/InstagramLogo.svg" alt="InstaLogo" />
+                            </div>
+                        </div>
+
+                        <div class="footer-right">
+                            <a
+                                href="https://www.google.com/maps/place/Vancouver+Lookout/@49.2849182,-123.1122284,568m/data=!3m2!1e3!4b1!4m6!3m5!1s0x5486717860aced7d:0x50dd6fe331e37ba1!8m2!3d49.2849182!4d-123.1122284!16s%2Fg%2F1tfv070d?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D">
+                                <picture>
+                                    <source media="(max-width: 767px)" srcset="/assets/images/footer/Footer_map_mobile.png">
+                                    <img src="/assets/images/footer/Footer_map.svg" alt="Footer_map">
+                                </picture>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <a href="#" class="f-legal">Privacy &amp; Policy</a>
+                        <span class="f-copy">Copyright © 2025 Vancouver Lookout. All rights reserved.</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        </div>
+    </footer>
+    <!-- FOOTER OVER -->
+    <script>
+        $('.t-slider').slick({
+            slidesToShow: 1, slidesToScroll: 1, infinite: true, autoplay: false, arrows: false,
+            dots: true, fade: true, cssEase: 'linear', customPaging: function (slider, i) {
+                return '<span class="t-dot"></span>';
+            }
+        });
+    </script>
+    <script>
+
+
+      
+    </script>
+    <script>
+        // mobile -- nav
+
+        const menuToggle = document.getElementById("menuToggle");
+        const closeMenu = document.getElementById("closeMenu");
+        const mobileNav = document.getElementById("mobileNav");
+
+        menuToggle.addEventListener("click", () => {
+            mobileNav.classList.add("active");
+        });
+
+        closeMenu.addEventListener("click", () => {
+            mobileNav.classList.remove("active");
+        });
+
+        // mobile -- nav
+
+        document.addEventListener("DOMContentLoaded", () => {
+            const c = document.querySelector(".sidebar-carousel");
+            let cloned = false;
+            let autoScrollInterval;
+
+            function enableMobileCarousel() {
+                if (cloned) return;
+                c.innerHTML += c.innerHTML;
+                cloned = true;
+
+                let speed = 1;
+                function autoScroll() {
+                    c.scrollLeft += speed;
+                    if (c.scrollLeft >= c.scrollWidth / 2) {
+                        c.scrollLeft = 0;
+                    }
+                }
+                autoScrollInterval = setInterval(autoScroll, 20);
+            }
+
+            function disableMobileCarousel() {
+                clearInterval(autoScrollInterval);
+                if (cloned) {
+                    const cards = [...c.children];
+                    const half = cards.length / 2;
+                    c.innerHTML = "";
+                    for (let i = 0; i < half; i++) {
+                        c.appendChild(cards[i]);
+                    }
+                    cloned = false;
+                }
+                c.scrollLeft = 0;
+            }
+
+            function checkMode() {
+                if (window.innerWidth <= 768) {
+                    enableMobileCarousel();
+                } else {
+                    disableMobileCarousel();
+                }
+            }
+
+
+            checkMode();
+
+            window.addEventListener("resize", checkMode);
+        });
+
+
+
+
+
+    </script>
+    <script>
+
+        // timeline start ================================
+
+        (() => {
+            const timeline = document.querySelector('.timeline');
+            const progressFill = document.querySelector('.progress-fill');
+            const progressDot = document.querySelector('.progress-dot');
+            const items = Array.from(document.querySelectorAll('.timeline-item'));
+            if (!timeline || !progressFill || !progressDot || !items.length) return;
+
+            let dotPositions = [], totalH = 0;
+            let rawY = 0, targetY = 0, currentY = 0;
+
+            const calc = () => {
+                const tRect = timeline.getBoundingClientRect();
+                const tTop = tRect.top + window.scrollY;
+                totalH = timeline.offsetHeight;
+                dotPositions = items
+                    .map(it => {
+                        const d = it.querySelector('.timeline-dot');
+                        if (!d) return null;
+                        const r = d.getBoundingClientRect();
+                        const center = r.top + window.scrollY + r.height / 2;
+                        return { dot: d, pos: Math.max(0, Math.min(totalH, Math.round(center - tTop))) };
+                    })
+                    .filter(Boolean);
+            };
+
+            const updateRawY = () => {
+                const r = timeline.getBoundingClientRect();
+                const p = (window.innerHeight - r.top) / (r.height + window.innerHeight);
+                rawY = Math.min(Math.max(p, 0), 1) * totalH;
+                if (dotPositions.length) {
+                    let nearest = dotPositions[0], md = Math.abs(nearest.pos - rawY);
+                    for (let i = 1; i < dotPositions.length; i++) {
+                        const d = Math.abs(dotPositions[i].pos - rawY);
+                        if (d < md) { md = d; nearest = dotPositions[i]; }
+                    }
+                    targetY = nearest.pos;
+                } else {
+                    targetY = rawY;
+                }
+
+                dotPositions.forEach(({ dot, pos }) => dot.classList.toggle('active', pos <= targetY + 1));
+            };
+
+
+            const raf = () => {
+                currentY += (targetY - currentY) * 0.12;
+                if (Math.abs(targetY - currentY) < 0.3) currentY = targetY;
+                progressFill.style.height = Math.max(0, Math.min(totalH, currentY)) + 'px';
+                progressDot.style.top = Math.max(0, currentY - progressDot.offsetHeight / 2) + 'px';
+                requestAnimationFrame(raf);
+            };
+
+
+            const init = () => { calc(); updateRawY(); };
+            window.addEventListener('scroll', updateRawY, { passive: true });
+            window.addEventListener('resize', () => { calc(); updateRawY(); });
+
+            window.addEventListener('load', () => { calc(); updateRawY(); });
+
+
+            if (window.ResizeObserver) {
+                new ResizeObserver(() => { calc(); updateRawY(); }).observe(timeline);
+            }
+
+            init();
+            raf();
+        })();
+
+        document.addEventListener("DOMContentLoaded", () => {
+            const timeline = document.querySelector(".timeline");
+            const line = document.querySelector(".timeline-progress");
+            const fill = document.querySelector(".progress-fill");
+            const activeDot = document.querySelector(".progress-dot");
+            const dots = Array.from(document.querySelectorAll(".timeline-dot"));
+
+            if (!timeline || !line || !fill || !activeDot || !dots.length) return;
+
+            function updateTimeline() {
+                const viewportCenter = window.innerHeight / 2;
+
+                // 1) find which dot is closest to viewport center
+                let closestIndex = 0;
+                let minDist = Infinity;
+
+                dots.forEach((dot, i) => {
+                    const rect = dot.getBoundingClientRect();
+                    const centerY = rect.top + rect.height / 2;
+                    const dist = Math.abs(centerY - viewportCenter);
+                    if (dist < minDist) {
+                        minDist = dist;
+                        closestIndex = i;
+                    }
+                });
+
+                const currentDot = dots[closestIndex];
+
+                // 2) measure current dot relative to the line
+                const lineRect = line.getBoundingClientRect();
+                const dotRect = currentDot.getBoundingClientRect();
+                const dotCenterY = dotRect.top + dotRect.height / 2;
+                const relativeY = dotCenterY - lineRect.top;
+
+                // 3) move blue active dot + fill to EXACT same Y
+                activeDot.style.top = (relativeY - activeDot.offsetHeight / 2) + "px";
+                fill.style.height = relativeY + "px";
+
+                // 4) opacity: current grey dot hidden, others visible
+                dots.forEach((dot, i) => {
+                    dot.classList.toggle("active", i === closestIndex);
+                });
+            }
+
+            window.addEventListener("scroll", updateTimeline, { passive: true });
+            window.addEventListener("resize", updateTimeline);
+            updateTimeline();
+        });
+
+        // timeline end ================================
+
+
+        /* Fixed JS: snap slides to the phone's horizontal screen center (not PNG center).
+   - Uses the phone mockup image as reference (local uploaded file used below).
+   - Snaps slide into exact horizontal center, then pauses, then resumes.
+*/
+
+        const track = document.getElementById("sliderTrack");
+        const phoneEl = document.querySelector(".mobile-frame img");
+
+        // Use the uploaded phone mockup (remove/change if you already specify src in HTML)
+        if (phoneEl) phoneEl.src = "/assets/images/about/mobile.png";
+
+        track.style.animation = "none"; // ensure CSS animation won't fight JS
+
+        let slides = Array.from(track.querySelectorAll(".slide"));
+
+        // CONFIG
+        const speedPxPerSec = 120;   // pixels per second movement
+        const pauseMs = 2000;        // pause time when centered
+        const centerThresholdPx = 40; // hit area (px) to consider "close enough" before snapping
+
+        // STATE
+        let pos = 0;            // translateX position applied to track
+        let lastTime = null;
+        let pausedUntil = 0;    // timestamp (performance.now()) until movement is paused
+        let lastCentered = null; // last slide that was centered
+
+        // helper: apply transform
+        function applyPos() {
+            track.style.transform = `translate3d(${pos}px,0,0)`;
+        }
+
+        // helper: compute the phone *inner screen* horizontal center
+        // we subtract a small bezel fraction to target the visible screen area of your PNG
+        function getPhoneScreenCenterX() {
+            const r = phoneEl.getBoundingClientRect();
+            // tweak bezel fractions if your PNG has thicker borders
+            const bezelLeft = r.width * 0.055;   // left bezel width (fraction of phone width)
+            const bezelRight = r.width * 0.055;  // right bezel width
+            const screenLeft = r.left + bezelLeft;
+            const screenRight = r.right - bezelRight;
+            return (screenLeft + screenRight) / 2;
+        }
+
+        // snap the given slide so it's exactly centered in the phone screen
+        function snapSlideToCenter(slide) {
+            const phoneCenterX = getPhoneScreenCenterX();
+            const sRect = slide.getBoundingClientRect();
+            const slideCenterX = sRect.left + sRect.width / 2;
+
+            // how much we must move the whole track (position) to align slideCenterX -> phoneCenterX
+            const correction = phoneCenterX - slideCenterX;
+
+            pos += correction;         // move track by correction
+            applyPos();
+        }
+
+        // center-check and handle pause
+        function checkAndHandleCenter(now) {
+            if (!phoneEl) return;
+
+            const phoneCenter = getPhoneScreenCenterX();
+
+            slides.forEach(slide => {
+                const rect = slide.getBoundingClientRect();
+                const slideCenter = rect.left + rect.width / 2;
+                const dist = Math.abs(slideCenter - phoneCenter);
+
+                // if slide is within threshold and not already handled & not currently paused
+                if (dist < centerThresholdPx && now > pausedUntil && slide !== lastCentered) {
+                    // snap exactly
+                    snapSlideToCenter(slide);
+
+                    // mark centered
+                    slide.classList.add("is-center");
+                    lastCentered = slide;
+
+                    // pause motion
+                    pausedUntil = now + pauseMs;
+
+                    // remove center class shortly before resume for a smooth exit
+                    setTimeout(() => {
+                        if (slide && slide.classList) slide.classList.remove("is-center");
+                    }, Math.max(0, pauseMs - 150));
+                }
+
+                // clear lastCentered when it moves away sufficiently
+                if (dist > centerThresholdPx + 80 && slide === lastCentered && now > pausedUntil) {
+                    lastCentered = null;
+                }
+            });
+        }
+
+        // main animation loop (time-delta based)
+        function loop(now) {
+            if (!lastTime) lastTime = now;
+            const dt = (now - lastTime) / 1000;
+            lastTime = now;
+
+            // move only when not paused
+            if (now > pausedUntil) {
+                pos -= speedPxPerSec * dt;
+
+                // infinite wrap (we rely on duplicated slides in markup)
+                const halfWidth = track.scrollWidth / 2;
+                if (Math.abs(pos) > halfWidth) {
+                    pos += halfWidth;
+                    lastCentered = null; // allow re-trigger after wrap
+                }
+                applyPos();
+            }
+
+            checkAndHandleCenter(now);
+            requestAnimationFrame(loop);
+        }
+
+        // initial position: place track so first slides are roughly centered
+        function init() {
+            slides = Array.from(track.querySelectorAll(".slide"));
+            pos = -Math.floor(track.scrollWidth / 4); // start offset
+            applyPos();
+        }
+
+        // start
+        window.addEventListener("load", () => {
+            init();
+            requestAnimationFrame(loop);
+        });
+
+        window.addEventListener("resize", () => {
+            init();
+        });
+    </script>
+</body>
+
+</html>

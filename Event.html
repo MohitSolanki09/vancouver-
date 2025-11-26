@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vancouver Lookout - Event & Rentals</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&family=Manrope:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Poppins:wght@100&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Special+Gothic+Expanded+One&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/sub-page.css">
+    <link rel="stylesheet" href="assets/css/Responsive/sub-page-responsive.css">
+    <link rel="stylesheet" href="assets/css/Home_style.css">
+    <link rel="stylesheet" href="assets/css/Responsive/Home_responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&family=Manrope:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Poppins:wght@100&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Special+Gothic+Expanded+One&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- 1) Top blue line: 1440×36 -->
+    <div class="topline">
+        <div class="canvas">
+            <p>OPEN 10AM TO 6PM (LAST ELEVATOR UP 5:30PM)</p>
+        </div>
+    </div>
+
+    <!-- 2) Header: 1440×80 -->
+    <header class="header">
+        <div class="canvas">
+            <div class="header-inner">
+                <div class="navwrap">
+                    <a class="brand" href="/Home.html">
+                        <img src="/assets/images/home/logo.svg" alt="Vancouver Lookout" />
+                    </a>
+
+                    <!-- Hamburger Btn -->
+                    <button class="menu-toggle" id="menuToggle">
+                        <img src="/assets/icons/hamburger.svg" alt="Menu" />
+                    </button>
+
+                    <nav class="nav_links">
+                        <a href="/About.html">About</a>
+                        <a href="/Hours.html">Plan Your Visit</a>
+                        <a href="/Event.html">Private Rentals</a>
+                        <a href="/Contact.html">Contact</a>
+                    </nav>
+                    <button class="buy" href="#">
+                        <span class="text">Buy Now</span>
+                        <span class="btn-img">
+                            <img src="/assets/icons/Arrow Right Up.svg" alt="" />
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Nav -->
+        <div class="mobile-nav" id="mobileNav">
+            <p class="mobile-hours">OPEN 10AM TO 6PM (LAST ELEVATOR UP 5:30PM)</p>
+            <div class="mobile-top">
+                <img src="/assets/images/home/logo.svg" alt="Vancouver Lookout" class="mobile-logo" />
+                <button class="close-btn" id="closeMenu">
+                    <img src="/assets/icons/hamburger_close.svg" alt="Close" />
+                </button>
+            </div>
+
+            <div class="mobile-menu-main">
+                <ul class="mobile-menu">
+                    <li class="dropdown">
+                        <a href="/About.html">ABOUT</a>
+                    </li>
+                    <li class="dropdown">
+                        <a href="/Hours.html">PLAN YOUR VISIT</a>
+                    </li>
+                    <li><a href="/Event.html">PRIVATE RENTALS</a></li>
+                    <li><a href="/Contact.html">CONTACT</a></li>
+                </ul>
+
+                <button class="buy mobile-buy">
+                    <span class="text">Buy Now</span>
+                    <span class="btn-img">
+                        <img src="/assets/icons/Arrow Right Up.svg" alt="" />
+                    </span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- =====HERO SECTION===== -->
+    <div class="canvas event-sec-1">
+        <section class="event_hero">
+            <div class="event_hero_image">
+                <div class="container">
+                    <div class="overlay-content">
+                        <h1 class="banner-heading">Elevate Your Story</h1>
+                        <p>Explore Vancouver from above with our self-guided audio tour — your pace, your language, your
+                            story.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- =====HERO SECTION OVER===== -->
+
+
+    <!-- SECTION 2 -->
+    <div class="event-sec">
+        <div class="canvas">
+            <section class="event-wrapper">
+
+                <div class="event-content">
+                    <h2 class="common-title">Host Your Event Above the City</h2>
+                    <div class="event-text">
+                        <p>The Vancouver Lookout offers over 5,000 square feet of space that can be transformed into a
+                            stunning venue for your event — from private parties and corporate meetings to receptions
+                            and meet-ups.</p>
+                        <p>We welcome private event rentals outside of regular operating hours.</p>
+                    </div>
+                    <div class="included-amenities">
+                        <h4>Included Amenities</h4>
+                        <p class="opcity">Enjoy these at no additional cost:</p>
+
+                        <ul class="amenities">
+                            <li class="opcity">
+                                <a href="#">Inventory <span>
+                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M0.810547 12.8102L12.9628 0.810181M12.9628 0.810181H3.8486M12.9628 0.810181V9.81018"
+                                                stroke="#086493" stroke-width="1.6203" stroke-linecap="round"
+                                                stroke-linejoin="round" />
+                                        </svg></span>
+                                </a>
+                            </li>
+                            <li class="opcity">
+                                <a href="#">Exclusive access to large floor plan <span>
+                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M0.810547 12.8102L12.9628 0.810181M12.9628 0.810181H3.8486M12.9628 0.810181V9.81018"
+                                                stroke="#086493" stroke-width="1.6203" stroke-linecap="round"
+                                                stroke-linejoin="round" />
+                                        </svg></span>
+                                </a>
+                            </li>
+                            <li class="opcity">
+                                <a href="#">Access to a caterer’s kitchen <span>
+                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M0.810547 12.8102L12.9628 0.810181M12.9628 0.810181H3.8486M12.9628 0.810181V9.81018"
+                                                stroke="#086493" stroke-width="1.6203" stroke-linecap="round"
+                                                stroke-linejoin="round" />
+                                        </svg></span>
+                                </a>
+                            </li>
+                            <li class="opcity">
+                                <a href="#">Wi-Fi <span>
+                                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M0.810547 12.8102L12.9628 0.810181M12.9628 0.810181H3.8486M12.9628 0.810181V9.81018"
+                                                stroke="#086493" stroke-width="1.6203" stroke-linecap="round"
+                                                stroke-linejoin="round" />
+                                        </svg></span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="event-image">
+                    <img src="/assets/images/event/event_sec2_img.png" alt="">
+                </div>
+
+
+
+                <div class="stats-panel">
+                    <div class="stat">
+                        <h3>200</h3>
+                        <p>Guests capacity</p>
+                    </div>
+
+                    <div class="stat">
+                        <h3>Vendors</h3>
+                        <p>Preferred list available</p>
+                    </div>
+
+                    <div class="stat">
+                        <h3>Floor Plan</h3>
+                        <p>Exclusive Access</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+    <!-- SECTION 2 OVER -->
+
+    <!-- SECTION 3 -->
+    <section class="enquiry-section2 container">
+        <div class="enquiry_inner">
+            <div class="enquiry-content">
+                <h2>Enquire About Venue Rental</h2>
+                <p>Our team will get back to you within 24 hours.</p>
+                <button class="cta-btn"> Contact us <span><svg width="12" height="12" viewBox="0 0 14 14" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M0.800781 12.8L12.8008 0.800049M12.8008 0.800049H3.80078M12.8008 0.800049V9.80005"
+                                stroke="black" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg></span></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3 OVER -->
+
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="canvas">
+            <div class="footer-card">
+                <div class="footer-inner">
+                    <div class="footer-wrapper">
+                        <div class="footer-left">
+                            <div class="f-brand">
+                                <img src="assets/images/home/footer_logo.svg" alt="Vancouver Lookout" />
+                            </div>
+                            <div class="main-block">
+                                <div class="f-block">
+                                    <span class="f-label">EMAIL</span>
+                                    <a class="f-link"
+                                        href="mailto:info@vancouverlookout.com">info@vancouverlookout.com</a>
+                                </div>
+
+                                <div class="f-block">
+                                    <span class="f-label">SUPPORT</span>
+                                    <a class="f-link"
+                                        href="mailto:ticketsupport@vancouverlookout.com">ticketsupport@vancouverlookout.com</a>
+                                </div>
+
+                                <div class="f-block">
+                                    <span class="f-label">ADDRESS</span>
+                                    <p class="f-text">
+                                        555 West Hastings Street,<br />
+                                        Vancouver, BC V6B 4N6, Canada
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="f-social">
+
+                                <img src="/assets/icons/FacebookLogo.svg" alt="fblogo" />
+                                <img src="/assets/icons/InstagramLogo.svg" alt="InstaLogo" />
+
+                            </div>
+                        </div>
+
+                        <div class="footer-right">
+                            <a
+                                href="https://www.google.com/maps/place/Vancouver+Lookout/@49.2849182,-123.1122284,568m/data=!3m2!1e3!4b1!4m6!3m5!1s0x5486717860aced7d:0x50dd6fe331e37ba1!8m2!3d49.2849182!4d-123.1122284!16s%2Fg%2F1tfv070d?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D">
+                                <picture>
+                                    <source media="(max-width: 767px)" srcset="/assets/images/footer/Footer_map_mobile.png">
+                                    <img src="/assets/images/footer/Footer_map.svg" alt="Footer_map">
+                                </picture>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <a href="#" class="f-legal">Privacy &amp; Policy</a>
+                        <span class="f-copy">Copyright © 2025 Vancouver Lookout. All rights reserved.</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        </div>
+    </footer>
+    <!-- FOOTER OVER -->
+</body>
+
+</html>

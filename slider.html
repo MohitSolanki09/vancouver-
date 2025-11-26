@@ -1,0 +1,134 @@
+<style>
+	.slider-container {
+    overflow-x: hidden;
+	max-width: 1200px;
+	margin:0 auto;
+}
+
+/* mobile frame */
+.mobile-frame {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    pointer-events: none;
+	z-index: 1;
+	box-shadow: -33px 20px 46.5px 0px #0000001A;
+}
+
+.mobile-frame img {
+    width: 300px;
+    height: auto;
+}
+
+/* slider movement */
+.slider-track {
+    display: flex;
+    gap: 30px;
+    animation: sliderMove 22s linear infinite;
+    width: max-content;
+	position: relative;
+    z-index: 1;
+	justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+/* repeat animation */
+@keyframes sliderMove {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+.slide {
+    width: 240px;
+    height: 284px;
+    border-radius: 25px;
+    overflow: hidden;
+    transition: .5s ease;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .7s cubic-bezier(.22,.61,.36,1);
+}
+
+/* zoom when entering center of mobile frame */
+.slide.is-center {
+    transform: translateY(0px) scale(1.2);
+    /* transform: scale(1.15); */
+    filter: drop-shadow(0px 15px 35px rgba(0,0,0,0.28));
+}
+
+.slide.is-center img {
+    transform: scale(1);
+}
+
+/* fade edges */
+.slider-container::before,
+.slider-container::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 20%;
+    height: 100%;
+    z-index: 40;
+    pointer-events: none;
+}
+
+.slider-container::before {
+    left: 0;
+    background: linear-gradient(to right, white, transparent);
+}
+
+.slider-container::after {
+    right: 0;
+    background: linear-gradient(to left, white, transparent);
+}
+
+</style>
+<div class="slider-container">
+
+	<div class="mobile-frame">
+		<img src="/assets/images/about/mobile.png" alt>
+	</div>
+
+	<div class="slider-track" id="sliderTrack">
+		<!-- duplicated for infinite smooth loop -->
+		<div class="slide"><img src="/assets/images/about/view_slider1_img.jpg"></div>
+		<div class="slide"><img src="/assets/images/about/view_slider2_img.jpg"></div>
+		<div class="slide"><img src="/assets/images/about/view_slider3_img.jpg"></div>
+		<div class="slide"><img src="/assets/images/about/view_slider4_img.jpg"></div>
+		<div class="slide"><img src="/assets/images/about/view_slider5_img.jpg"></div>
+
+		<!-- duplicate again -->
+		<div class="slide"><img src="/assets/images/about/view_slider1_img.jpg"></div>
+		<div class="slide"><img src="/assets/images/about/view_slider2_img.jpg"></div>
+		<div class="slide"><img src="/assets/images/about/view_slider3_img.jpg"></div>
+		<div class="slide"><img src="/assets/images/about/view_slider4_img.jpg"></div>
+		<div class="slide"><img src="/assets/images/about/view_slider5_img.jpg"></div>
+	</div>
+
+</div>
+<script>
+	const slides = document.querySelectorAll(".slide");
+
+function checkCenter() {
+    const phoneCenter = window.innerWidth / 2;  // mobile frame center
+
+    slides.forEach(slide => {
+        const rect = slide.getBoundingClientRect();
+        const slideCenter = rect.left + rect.width / 2;
+
+        const distance = Math.abs(phoneCenter - slideCenter);
+
+        slide.classList.toggle("is-center", distance < 130);
+    });
+}
+
+// check continuously while slider moves
+setInterval(checkCenter, 150);
+checkCenter();
+
+</script>

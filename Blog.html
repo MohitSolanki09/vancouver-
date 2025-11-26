@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vancouver Lookout - Blog</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&family=Manrope:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Poppins:wght@100&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Special+Gothic+Expanded+One&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/sub-page.css">
+    <link rel="stylesheet" href="assets/css/Home_style.css">
+    <link rel="stylesheet" href="/assets/css/Responsive/Home_responsive.css">
+    <link rel="stylesheet" href="/assets/css/Responsive/sub-page-responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&family=Manrope:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Poppins:wght@100&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Special+Gothic+Expanded+One&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- 1) Top blue line: 1440×36 -->
+    <div class="topline">
+        <div class="canvas">
+            <p>OPEN 10AM TO 6PM (LAST ELEVATOR UP 5:30PM)</p>
+        </div>
+    </div>
+
+    <!-- 2) Header: 1440×80 -->
+    <header class="header">
+        <div class="canvas">
+            <div class="header-inner">
+                <div class="navwrap">
+                    <a class="brand" href="/Home.html">
+                        <img src="/assets/images/home/logo.svg" alt="Vancouver Lookout" />
+                    </a>
+
+                    <!-- Hamburger Btn -->
+                    <button class="menu-toggle" id="menuToggle">
+                        <img src="/assets/icons/hamburger.svg" alt="Menu" />
+                    </button>
+
+                    <nav class="nav_links">
+                        <a href="/About.html">About</a>
+                        <a href="/Hours.html">Plan Your Visit</a>
+                        <a href="/Event.html">Private Rentals</a>
+                        <a href="/Contact.html">Contact</a>
+                    </nav>
+                    <button class="buy" href="#">
+                        <span class="text">Buy Now</span>
+                        <span class="btn-img">
+                            <img src="/assets/icons/Arrow Right Up.svg" alt="" />
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Nav -->
+        <div class="mobile-nav" id="mobileNav">
+            <p class="mobile-hours">OPEN 10AM TO 6PM (LAST ELEVATOR UP 5:30PM)</p>
+            <div class="mobile-top">
+                <img src="/assets/images/home/logo.svg" alt="Vancouver Lookout" class="mobile-logo" />
+                <button class="close-btn" id="closeMenu">
+                    <img src="/assets/icons/hamburger_close.svg" alt="Close" />
+                </button>
+            </div>
+
+            <div class="mobile-menu-main">
+                <ul class="mobile-menu">
+                    <li class="dropdown">
+                        <a href="/About.html">ABOUT</a>
+                    </li>
+                    <li class="dropdown">
+                        <a href="/Hours.html">PLAN YOUR VISIT</a>
+                    </li>
+                    <li><a href="/Event.html">PRIVATE RENTALS</a></li>
+                    <li><a href="/Contact.html">CONTACT</a></li>
+                </ul>
+
+                <button class="buy mobile-buy">
+                    <span class="text">Buy Now</span>
+                    <span class="btn-img">
+                        <img src="/assets/icons/Arrow Right Up.svg" alt="" />
+                    </span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTION 1  -->
+    <section class="blogs-section">
+        <div class="blog-section-inner">
+            <div class="blogs-head">
+                <p class="blogs-eyebrow">OUR BLOGS</p>
+                <h2 class="blogs-title">Stories That Shape the Skyline</h2>
+                <div class="blogs-filter-wrapper">
+                    <div class="blogs-filters auto-scroll">
+                        <button class="active">All</button>
+                        <button>Annual</button>
+                        <button>Architecture</button>
+                        <button>Deutsch</button>
+                        <button>Bars</button>
+                        <button>Events in Vancouver</button>
+                        <button>Attractions in Vancouver</button>
+                        <button>Family festival</button>
+                        <button>Canada city events</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="blogs-grid">
+                    <!-- CARD 1 -->
+                    <article class="blog-card">
+                        <div class="blog-img">
+                            <img src="/assets/images/blog/blog_1_img.png" class="blog-img1" />
+                        </div>
+
+                        <div class="blog-content">
+                            <p class="blog-meta">Things to Do in Vancouver, Uncategorized</p>
+                            <div class="blog-sub-content">
+                                <h3 class="blog-title">
+                                    Vancouver’s Most Interesting Buildings – Through the Decades...
+                                </h3>
+                                <p class="blog-text">
+                                    Vancouver has a long history of being an architecturally significant city...
+                                </p>
+                            </div>
+                            <!-- <a href="#" class="blog-link">READ MORE →</a> -->
+                            <div class="blog-link">
+                                <a href="">READ MORE
+                                    <svg width="25" height="25" viewBox="0 0 25 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M5.89844 19.5L18.0507 7M18.0507 7H8.93649M18.0507 7V16.375"
+                                            stroke="#086493" stroke-width="1.6203" stroke-linecap="round"
+                                            stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- CARD 2 -->
+                    <article class="blog-card">
+                        <div class="blog-img">
+                            <img src="/assets/images/blog/blog_2_img.png" class="blog-img2" />
+                        </div>
+                        <div class="blog-content">
+                            <p class="blog-meta">Things to Do in Vancouver, Uncategorized, Food</p>
+                            <div class="blog-sub-content">
+
+                                <h3 class="blog-title">Vancouver’s Nightlife – 4 Great Clubs</h3>
+                                <p class="blog-text">Welcome to Vancouver! This gorgeous city has plenty to offer, such
+                                    as
+                                    beautiful scenery, lively...</p>
+                            </div>
+                            <div class="blog-link">
+                                <a href="">READ MORE
+                                    <svg width="25" height="25" viewBox="0 0 25 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M5.89844 19.5L18.0507 7M18.0507 7H8.93649M18.0507 7V16.375"
+                                            stroke="#086493" stroke-width="1.6203" stroke-linecap="round"
+                                            stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- CARD 3 -->
+                    <article class="blog-card">
+                        <div class="blog-img">
+                            <img src="/assets/images/blog/blog_3_img.png" class="blog-img3" />
+                        </div>
+                        <div class="blog-content">
+                            <p class="blog-meta">Things to Do in Vancouver, Attractions</p>
+                            <div class="blog-sub-content">
+                                <h3 class="blog-title">Vancouver’s Nightlife – 4 Great Bars</h3>
+                                <p class="blog-text">
+                                    Welcome to Vancouver! This gorgeous city has plenty to offer, such as beautiful
+                                    scenery...
+                                </p>
+                            </div>
+                            <div class="blog-link">
+                                <a href="">READ MORE
+                                    <svg width="25" height="25" viewBox="0 0 25 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M5.89844 19.5L18.0507 7M18.0507 7H8.93649M18.0507 7V16.375"
+                                            stroke="#086493" stroke-width="1.6203" stroke-linecap="round"
+                                            stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- CARD 4 -->
+                    <article class="blog-card">
+                        <div class="blog-img">
+                            <img src="/assets/images/blog/blog_4_img.png" class="blog-img4" />
+                        </div>
+                        <div class="blog-content">
+                            <p class="blog-meta">Spring, Summer,Things to Do in Vancouver</p>
+                            <div class="blog-sub-content">
+                                <h3 class="blog-title">5 Great Record Stores in Vancouver</h3>
+                                <p class="blog-text">
+                                    Nobody saw it coming, but soon enough, good old-fashioned vinyl records will outsell
+                                    CDs for...
+                                </p>
+                            </div>
+                            <div class="blog-link">
+                                <a href="">READ MORE
+                                    <svg width="25" height="25" viewBox="0 0 25 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M5.89844 19.5L18.0507 7M18.0507 7H8.93649M18.0507 7V16.375"
+                                            stroke="#086493" stroke-width="1.6203" stroke-linecap="round"
+                                            stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- CARD 5 -->
+                    <article class="blog-card">
+                        <div class="blog-img">
+                            <img src="/assets/images/blog/blog_5_img.png" class="blog-img5" />
+                        </div>
+                        <div class="blog-content">
+                            <p class="blog-meta">Our News,Winter,Food,Our News</p>
+                            <div class="blog-sub-content">
+                                <h3 class="blog-title">Top 5 Breakfast Spots Near The Vancouver Lookout</h3>
+                                <p class="blog-text">
+                                    Feeling jetlagged or fatigued? Is the early wake up time hampering your mood? Well,
+                                    the solution...
+                                </p>
+                            </div>
+                            <div class="blog-link">
+                                <a href="">READ MORE
+                                    <svg width="25" height="25" viewBox="0 0 25 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M5.89844 19.5L18.0507 7M18.0507 7H8.93649M18.0507 7V16.375"
+                                            stroke="#086493" stroke-width="1.6203" stroke-linecap="round"
+                                            stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- CARD 6 -->
+                    <article class="blog-card">
+                        <div class="blog-img">
+                            <img src="/assets/images/blog/blog_6_img.png" class="blog-img6" />
+                        </div>
+                        <div class="blog-content">
+                            <p class="blog-meta">Fall,Our News,Things to Do in Vancouver</p>
+                            <div class="blog-sub-content">
+                                <h3 class="blog-title">A Perfect Day in Vancouver</h3>
+                                <p class="blog-text">
+                                    Maybe you’re only in Vancouver for a day before your cruise ship leaves from Canada
+                                    Place...
+                                </p>
+                            </div>
+                            <div class="blog-link">
+                                <a href="">READ MORE
+                                    <svg width="25" height="25" viewBox="0 0 25 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M5.89844 19.5L18.0507 7M18.0507 7H8.93649M18.0507 7V16.375"
+                                            stroke="#086493" stroke-width="1.6203" stroke-linecap="round"
+                                            stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- CARD 7 -->
+                    <article class="blog-card">
+                        <div class="blog-img">
+                            <img src="/assets/images/blog/blog_7_img.png" class="blog-img7" />
+                        </div>
+                        <div class="blog-content">
+                            <p class="blog-meta">Attraction Review,Our Events,Our News,</p>
+                            <div class="blog-sub-content">
+                                <h3 class="blog-title">“App”-solutely Vancouver: A Guide to the Best Apps to have in...
+                                </h3>
+                                <p class="blog-text">
+                                    If you are reading this, you’re probably anticipating your trip to Vancouver or are
+                                    contemplating...
+                                </p>
+                            </div>
+                            <div class="blog-link">
+                                <a href="">READ MORE
+                                    <svg width="25" height="25" viewBox="0 0 25 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M5.89844 19.5L18.0507 7M18.0507 7H8.93649M18.0507 7V16.375"
+                                            stroke="#086493" stroke-width="1.6203" stroke-linecap="round"
+                                            stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- CARD 8 -->
+                    <article class="blog-card">
+                        <div class="blog-img">
+                            <img src="/assets/images/blog/blog_8_img.png" class="blog-img8" />
+                        </div>
+                        <div class="blog-content">
+                            <p class="blog-meta">Our News,Winter,Food,Our News</p>
+                            <div class="blog-sub-content">
+                                <h3 class="blog-title">Best Cafes in Vancouver
+                                </h3>
+                                <p class="blog-text">
+                                    Vancouver offers people a wide selection of unique coffee shops and cafes. Many of
+                                    these...
+                                </p>
+                            </div>
+                            <div class="blog-link">
+                                <a href="">READ MORE
+                                    <svg width="25" height="25" viewBox="0 0 25 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M5.89844 19.5L18.0507 7M18.0507 7H8.93649M18.0507 7V16.375"
+                                            stroke="#086493" stroke-width="1.6203" stroke-linecap="round"
+                                            stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- CARD 9 -->
+                    <article class="blog-card">
+                        <div class="blog-img">
+                            <img src="/assets/images/blog/blog_9_img.png" class="blog-img9" />
+                        </div>
+                        <div class="blog-content">
+                            <p class="blog-meta">Our Events,Things to Do in Vancouver Our News,</p>
+                            <div class="blog-sub-content">
+                                <h3 class="blog-title">Vancouver Pride Top Spots
+                                </h3>
+                                <p class="blog-text">
+                                    The end of July leading into the beginning of August marks an exciting time for the
+                                    LGBTQI+...
+                                </p>
+                            </div>
+                            <div class="blog-link">
+                                <a href="">READ MORE
+                                    <svg width="25" height="25" viewBox="0 0 25 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M5.89844 19.5L18.0507 7M18.0507 7H8.93649M18.0507 7V16.375"
+                                            stroke="#086493" stroke-width="1.6203" stroke-linecap="round"
+                                            stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- CARD 10 -->
+                    <article class="blog-card">
+                        <div class="blog-img">
+                            <img src="/assets/images/blog/blog_10_img.png" class="blog-img10" />
+                        </div>
+                        <div class="blog-content">
+                            <p class="blog-meta">Things to Do in Vancouver,Winter,</p>
+                            <div class="blog-sub-content">
+                                <h3 class="blog-title">Christmas Light Displays in Vancouver
+                                </h3>
+                                <p class="blog-text">
+                                    It’s the most wonderful time of year again, where the city lights up and the
+                                    Christmas cheer...
+                                </p>
+                            </div>
+                            <div class="blog-link">
+                                <a href="">READ MORE
+                                    <svg width="25" height="25" viewBox="0 0 25 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M5.89844 19.5L18.0507 7M18.0507 7H8.93649M18.0507 7V16.375"
+                                            stroke="#086493" stroke-width="1.6203" stroke-linecap="round"
+                                            stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- CARD 11 -->
+                    <article class="blog-card">
+                        <div class="blog-img">
+                            <img src="/assets/images/blog/blog_11_img.png" class="blog-img11" />
+                        </div>
+                        <div class="blog-content">
+                            <p class="blog-meta">Our News,Winter,Food,Our News</p>
+                            <div class="blog-sub-content">
+                                <h3 class="blog-title">Perspectives: Talks & Discussions at the Lookout
+                                </h3>
+                                <p class="blog-text">
+                                    Harbour Centre’s Vancouver Lookout is celebrating its 40th anniversary. As a part of
+                                    its “coming of...
+                                </p>
+                            </div>
+                            <div class="blog-link">
+                                <a href="">READ MORE
+                                    <svg width="25" height="25" viewBox="0 0 25 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M5.89844 19.5L18.0507 7M18.0507 7H8.93649M18.0507 7V16.375"
+                                            stroke="#086493" stroke-width="1.6203" stroke-linecap="round"
+                                            stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- CARD 12 -->
+                    <article class="blog-card">
+                        <div class="blog-img">
+                            <img src="/assets/images/blog/blog_12_img.png" class="blog-img12" />
+                        </div>
+                        <div class="blog-content">
+                            <p class="blog-meta">Fall,Our News,Things to Do in Vancouver</p>
+                            <div class="blog-sub-content">
+                                <h3 class="blog-title">Winter Activities in Vancouver
+                                </h3>
+                                <p class="blog-text">
+                                    If you’ve been following the local news at all, you’ll know that the talk of the
+                                    town in Vancouver...
+                                </p>
+                            </div>
+                            <div class="blog-link">
+                                <a href="">READ MORE
+                                    <svg width="25" height="25" viewBox="0 0 25 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M5.89844 19.5L18.0507 7M18.0507 7H8.93649M18.0507 7V16.375"
+                                            stroke="#086493" stroke-width="1.6203" stroke-linecap="round"
+                                            stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="pagination">
+                    <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M9.30223 7.44141L5.5813 11.1623M5.5813 11.1623L9.30223 14.8833M5.5813 11.1623L16.7441 11.1623"
+                            stroke="#777E91" stroke-width="1.39535" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <a class="active">1</a>
+                    <a>2</a>
+                    <a>3</a>
+                    <a>4</a>
+                    <a>5</a>
+                    <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M13.0235 14.8842L16.7444 11.1632M16.7444 11.1632L13.0235 7.44232M16.7444 11.1632L5.58159 11.1632"
+                            stroke="black" stroke-width="1.39535" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 1 OVER -->
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="canvas">
+            <div class="footer-card">
+                <div class="footer-inner">
+                    <div class="footer-wrapper">
+                        <div class="footer-left">
+                            <div class="f-brand">
+                                <img src="assets/images/home/footer_logo.svg" alt="Vancouver Lookout" />
+                            </div>
+                            <div class="main-block">
+                                <div class="f-block">
+                                    <span class="f-label">EMAIL</span>
+                                    <a class="f-link"
+                                        href="mailto:info@vancouverlookout.com">info@vancouverlookout.com</a>
+                                </div>
+
+                                <div class="f-block">
+                                    <span class="f-label">SUPPORT</span>
+                                    <a class="f-link"
+                                        href="mailto:ticketsupport@vancouverlookout.com">ticketsupport@vancouverlookout.com</a>
+                                </div>
+
+                                <div class="f-block">
+                                    <span class="f-label">ADDRESS</span>
+                                    <p class="f-text">
+                                        555 West Hastings Street,<br />
+                                        Vancouver, BC V6B 4N6, Canada
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="f-social">
+
+                                <img src="/assets/icons/FacebookLogo.svg" alt="fblogo" />
+                                <img src="/assets/icons/InstagramLogo.svg" alt="InstaLogo" />
+
+                            </div>
+                        </div>
+
+                        <div class="footer-right">
+                            <a
+                                href="https://www.google.com/maps/place/Vancouver+Lookout/@49.2849182,-123.1122284,568m/data=!3m2!1e3!4b1!4m6!3m5!1s0x5486717860aced7d:0x50dd6fe331e37ba1!8m2!3d49.2849182!4d-123.1122284!16s%2Fg%2F1tfv070d?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D">
+                                <picture>
+                                    <source media="(max-width: 767px)" srcset="/assets/images/footer/Footer_map_mobile.png">
+                                    <img src="/assets/images/footer/Footer_map.svg" alt="Footer_map">
+                                </picture>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <a href="#" class="f-legal">Privacy &amp; Policy</a>
+                        <span class="f-copy">Copyright © 2025 Vancouver Lookout. All rights reserved.</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        </div>
+    </footer>
+    <script>
+        // mobile -- nav
+
+        const menuToggle = document.getElementById("menuToggle");
+        const closeMenu = document.getElementById("closeMenu");
+        const mobileNav = document.getElementById("mobileNav");
+
+        menuToggle.addEventListener("click", () => {
+            mobileNav.classList.add("active");
+        });
+
+        closeMenu.addEventListener("click", () => {
+            mobileNav.classList.remove("active");
+        });
+
+        // mobile -- nav
+
+
+        const section = document.querySelector(".section-lookout");
+        const card = section.querySelector(".lookout-card");
+
+        window.addEventListener("scroll", () => {
+            const secRect = section.getBoundingClientRect();
+            const cardRect = card.getBoundingClientRect();
+            const viewH = window.innerHeight;
+
+            const inView = secRect.top < viewH * 0.7 && secRect.bottom > viewH * 0.25;
+            const covered = cardRect.top < 160; if (inView && !covered) {
+                section.classList.add("active");
+                section.classList.remove("covered");
+            } else if (inView && covered) {
+                section.classList.add("covered");
+                section.classList.remove("active");
+            } else { section.classList.remove("active", "covered"); }
+        });
+        jQuery(document).ready(function ($) {
+            $('.mv-logos').slick({
+                slidesToShow: 6, slidesToScroll: 1, infinite:
+                    true, autoplay: true, autoplaySpeed: 0, speed: 4000, cssEase: 'linear', arrows: false, dots: false,
+                pauseOnHover: false, variableWidth: true, centerMode: false, swipe: false, touchMove: false
+            });
+            $('.t-slider').slick({
+                slidesToShow: 1, slidesToScroll: 1, infinite: true, autoplay: false, arrows: false,
+                dots: true, fade: true, cssEase: 'linear', customPaging: function (slider, i) {
+                    return '<span class="t-dot"></span>';
+                }
+            });
+        });
+    </script>
+    <script>
+        const scroller = document.querySelector(".blogs-filters");
+
+        let isDown = false;
+        let startX;
+        let scrollLeft;
+
+        scroller.addEventListener("mousedown", (e) => {
+            isDown = true;
+            scroller.classList.add("active");
+            startX = e.pageX - scroller.offsetLeft;
+            scrollLeft = scroller.scrollLeft;
+        });
+
+        scroller.addEventListener("mouseleave", () => {
+            isDown = false;
+            scroller.classList.remove("active");
+        });
+
+        scroller.addEventListener("mouseup", () => {
+            isDown = false;
+            scroller.classList.remove("active");
+        });
+
+        scroller.addEventListener("mousemove", (e) => {
+            if (!isDown) return;
+            e.preventDefault();
+            const x = e.pageX - scroller.offsetLeft;
+            const walk = (x - startX) * 1.5; // scroll speed
+            scroller.scrollLeft = scrollLeft - walk;
+        });
+
+    </script>
+</body>
+
+</html>

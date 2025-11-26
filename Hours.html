@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vancouver Lookout - Hours & Directions</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&family=Manrope:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Poppins:wght@100&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Special+Gothic+Expanded+One&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/Hours_style.css">
+    <link rel="stylesheet" href="assets/css/Responsive/Hours_responsive.css">
+    <link rel="stylesheet" href="assets/css/Responsive/Home_responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&family=Manrope:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Poppins:wght@100&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Special+Gothic+Expanded+One&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- 1) Top blue line: 1440×36 -->
+    <div class="topline">
+        <div class="canvas">
+            <p>OPEN 10AM TO 6PM (LAST ELEVATOR UP 5:30PM)</p>
+        </div>
+    </div>
+
+    <!-- 2) Header: 1440×80 -->
+    <header class="header">
+        <div class="canvas">
+            <div class="header-inner">
+                <div class="navwrap">
+                    <a class="brand" href="/Home.html">
+                        <img src="/assets/images/home/logo.svg" alt="Vancouver Lookout" />
+                    </a>
+
+                    <!-- Hamburger Btn -->
+                    <button class="menu-toggle" id="menuToggle">
+                        <img src="/assets/icons/hamburger.svg" alt="Menu" />
+                    </button>
+
+                    <nav class="nav_links">
+                        <a href="/About.html">About</a>
+                        <a href="/Hours.html">Plan Your Visit</a>
+                        <a href="/Event.html">Private Rentals</a>
+                        <a href="/Contact.html">Contact</a>
+                    </nav>
+                    <button class="buy" href="#">
+                        <span class="text">Buy Now</span>
+                        <span class="btn-img">
+                            <img src="/assets/icons/Arrow Right Up.svg" alt="" />
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Nav -->
+        <div class="mobile-nav" id="mobileNav">
+            <p class="mobile-hours">OPEN 10AM TO 6PM (LAST ELEVATOR UP 5:30PM)</p>
+            <div class="mobile-top">
+                <img src="/assets/images/home/logo.svg" alt="Vancouver Lookout" class="mobile-logo" />
+                <button class="close-btn" id="closeMenu">
+                    <img src="/assets/icons/hamburger_close.svg" alt="Close" />
+                </button>
+            </div>
+
+            <div class="mobile-menu-main">
+                <ul class="mobile-menu">
+                    <li class="dropdown">
+                        <a href="/About.html">ABOUT</a>
+                    </li>
+                    <li class="dropdown">
+                        <a href="/Hours.html">PLAN YOUR VISIT</a>
+                    </li>
+                    <li><a href="/Event.html">PRIVATE RENTALS</a></li>
+                    <li><a href="/Contact.html">CONTACT</a></li>
+                </ul>
+
+                <button class="buy mobile-buy">
+                    <span class="text">Buy Now</span>
+                    <span class="btn-img">
+                        <img src="/assets/icons/Arrow Right Up.svg" alt="" />
+                    </span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTION 1 -->
+    <section class="visit-section">
+        <div class="canvas">
+            <div class="visit-section-inner">
+                <div class="visit-sec-head">
+                    <p class="small-heading">PLAN YOUR VISIT</p>
+                    <h2 class="main-heading">Find our hours and the best ways to get here.</h2>
+                </div>
+
+                <div class="map-wrapper">
+                    <a
+                        href="https://www.google.com/maps/place/Vancouver+Lookout/@49.2849182,-123.1122284,568m/data=!3m2!1e3!4b1!4m6!3m5!1s0x5486717860aced7d:0x50dd6fe331e37ba1!8m2!3d49.2849182!4d-123.1122284!16s%2Fg%2F1tfv070d?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D">
+                        <picture>
+                            <source media="(max-width: 767px)" srcset="/assets/images/hours/Hours_map_mobile.png">
+                            <img src="/assets/images/hours/Hours_map.svg" alt="Hours_Map">
+                        </picture>
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- SECTION 1 OVER -->
+
+    <!-- SECTION 2 -->
+    <section class="info-section">
+        <div class="info-grid">
+
+            <!-- Address -->
+            <div class="info-box">
+                <img src="/assets/icons/hours/Address.svg" alt="">
+                <div class="info-box-sub">
+                    <h3>Address</h3>
+                    <p>555 West Hastings Street Vancouver,<br>BC V6B 4N4</p>
+                </div>
+            </div>
+
+            <!-- Walk -->
+            <div class="info-box">
+                <img src="/assets/icons/hours/walk.svg" alt="">
+                <div class="info-box-sub">
+                    <h3>Walk</h3>
+                    <p>Vancouver Lookout is centrally located in downtown Vancouver and is a short walk from many
+                        popular
+                        attractions and landmarks.</p>
+                </div>
+            </div>
+
+            <!-- Transit -->
+            <div class="info-box">
+                <img src="/assets/icons/hours/Transit.svg" alt="">
+                <div class="info-box-sub">
+                    <h3>Transit</h3>
+                    <p>We are located across the street from Waterfront Station – the terminus for the Skytrain,
+                        Seabus
+                        and
+                        many transit routes.</p>
+                </div>
+            </div>
+
+            <!-- Bike -->
+            <div class="info-box">
+                <img src="/assets/icons/hours/Bike.svg" alt="">
+                <div class="info-box-sub">
+                    <h3>Bike</h3>
+                    <p>Bike racks are located off Hastings Street.Please ensure you bring your own secure lock.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Parking 1 -->
+            <div class="info-box">
+                <img src="/assets/icons/hours/Parking at Harbour Centre.svg" alt="">
+                <div class="info-box-sub">
+                    <h3>Parking at Harbour Centre</h3>
+                    <p>There is no public or pay parking available at Harbour Centre.</p>
+                </div>
+            </div>
+
+            <!-- Parking 2 -->
+            <div class="info-box">
+                <img src="/assets/icons/hours/Parking at Harbour Centre.svg" alt="">
+                <div class="info-box-sub">
+                    <h3>Parking at 450 Cordova Street Parkade</h3>
+                    <p>A 600-stall multilevel parkade is located half a block east of Harbour Centre at 450 Cordova
+                        Street.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="btn-box">
+            <button class="special-btn">Special closures <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path d="M5 15L15 5M15 5H7.5M15 5V12.5" stroke="white" stroke-width="1.6" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </button>
+        </div>
+    </section>
+
+    <!-- SECTION 2 OVER -->
+
+    <!-- SEC 4 START -->
+    <section class="faq">
+        <div class="canvas">
+            <div class="faq__inner">
+                <div class="title-sec">
+                    <div class="faq__eyebrow">Frequently Asked Questions</div>
+                    <h1 class="faq__title">Everything You Need to Know</h1>
+                </div>
+
+                <div class="faq__list">
+                    <div class="faq-row">
+                        <details class="faq-item faq-item--lead" open>
+                            <summary class="faq-item_summary">
+                                What is the Vancouver Lookout?
+                            </summary>
+                            <div class="faq-item_content">
+                                Vancouver Lookout is an observation tower offering panoramic
+                                views of the city, mountains, and ocean from a glass elevator
+                                ride to the top.
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="faq-row">
+                        <details class="faq-item">
+                            <summary class="faq-item_summary">
+                                How high is the Vancouver Lookout?
+                            </summary>
+                            <div class="faq-item_content">
+                                The tower stands approximately 168 meters above street level
+                                at its viewing deck.
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="faq-row">
+                        <details class="faq-item">
+                            <summary class="faq-item_summary">
+                                When was the Vancouver Lookout established?
+                            </summary>
+                            <div class="faq-item_content">
+                                It opened in 1977 as part of the Harbour Centre complex.
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="faq-row">
+                        <details class="faq-item">
+                            <summary class="faq-item_summary">
+                                Are there any special experiences available?
+                            </summary>
+                            <div class="faq-item_content">
+                                Seasonal events and guided highlights are offered; check the
+                                venue’s schedule for current options.
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="faq-row">
+                        <details class="faq-item">
+                            <summary class="faq-item_summary">
+                                Is the Vancouver Lookout accessible?
+                            </summary>
+                            <div class="faq-item_content">
+                                Yes—elevators, accessible washrooms, and wide pathways are
+                                provided for a smoother visit.
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="faq_cta">
+                    <a class="pill" href="#" aria-label="View all frequently asked questions">
+                        View All Frequently Asked Questions
+                        <img src="/assets/icons/Arrow Right Up.svg" alt="rightUp" />
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ACCORDING SECTION END -->
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="canvas">
+            <div class="footer-card">
+                <div class="footer-inner">
+                    <div class="footer-wrapper">
+                        <div class="footer-left">
+                            <div class="f-brand">
+                                <img src="assets/images/home/footer_logo.svg" alt="Vancouver Lookout" />
+                            </div>
+                            <div class="main-block">
+                                <div class="f-block">
+                                    <span class="f-label">EMAIL</span>
+                                    <a class="f-link"
+                                        href="mailto:info@vancouverlookout.com">info@vancouverlookout.com</a>
+                                </div>
+
+                                <div class="f-block">
+                                    <span class="f-label">SUPPORT</span>
+                                    <a class="f-link"
+                                        href="mailto:ticketsupport@vancouverlookout.com">ticketsupport@vancouverlookout.com</a>
+                                </div>
+
+                                <div class="f-block">
+                                    <span class="f-label">ADDRESS</span>
+                                    <p class="f-text">
+                                        555 West Hastings Street,<br />
+                                        Vancouver, BC V6B 4N6, Canada
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="f-social">
+
+                                <img src="/assets/icons/FacebookLogo.svg" alt="fblogo" />
+                                <img src="/assets/icons/InstagramLogo.svg" alt="InstaLogo" />
+
+                            </div>
+                        </div>
+
+                        <div class="footer-right">
+                            <a
+                                href="https://www.google.com/maps/place/Vancouver+Lookout/@49.2849182,-123.1122284,568m/data=!3m2!1e3!4b1!4m6!3m5!1s0x5486717860aced7d:0x50dd6fe331e37ba1!8m2!3d49.2849182!4d-123.1122284!16s%2Fg%2F1tfv070d?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D">
+                                <picture>
+                                    <source media="(max-width: 767px)" srcset="/assets/images/footer/Footer_map_mobile.png">
+                                    <img src="/assets/images/footer/Footer_map.svg" alt="Footer_map">
+                                </picture>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <a href="#" class="f-legal">Privacy &amp; Policy</a>
+                        <span class="f-copy">Copyright © 2025 Vancouver Lookout. All rights reserved.</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        </div>
+    </footer>
+    <!-- FOOTER OVER -->
+    <script>
+        // mobile -- nav
+
+        const menuToggle = document.getElementById("menuToggle");
+        const closeMenu = document.getElementById("closeMenu");
+        const mobileNav = document.getElementById("mobileNav");
+
+        menuToggle.addEventListener("click", () => {
+            mobileNav.classList.add("active");
+        });
+
+        closeMenu.addEventListener("click", () => {
+            mobileNav.classList.remove("active");
+        });
+
+        // mobile -- nav
+
+
+        const section = document.querySelector(".section-lookout");
+        const card = section.querySelector(".lookout-card");
+
+        window.addEventListener("scroll", () => {
+            const secRect = section.getBoundingClientRect();
+            const cardRect = card.getBoundingClientRect();
+            const viewH = window.innerHeight;
+
+            const inView = secRect.top < viewH * 0.7 && secRect.bottom > viewH * 0.25;
+            const covered = cardRect.top < 160; if (inView && !covered) {
+                section.classList.add("active");
+                section.classList.remove("covered");
+            } else if (inView && covered) {
+                section.classList.add("covered");
+                section.classList.remove("active");
+            } else { section.classList.remove("active", "covered"); }
+        });
+        jQuery(document).ready(function ($) {
+            $('.mv-logos').slick({
+                slidesToShow: 6, slidesToScroll: 1, infinite:
+                    true, autoplay: true, autoplaySpeed: 0, speed: 4000, cssEase: 'linear', arrows: false, dots: false,
+                pauseOnHover: false, variableWidth: true, centerMode: false, swipe: false, touchMove: false
+            });
+            $('.t-slider').slick({
+                slidesToShow: 1, slidesToScroll: 1, infinite: true, autoplay: false, arrows: false,
+                dots: true, fade: true, cssEase: 'linear', customPaging: function (slider, i) {
+                    return '<span class="t-dot"></span>';
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

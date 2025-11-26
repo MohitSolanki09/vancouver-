@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vancouver Lookout - About</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&family=Manrope:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Poppins:wght@100&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Special+Gothic+Expanded+One&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/About_style.css" />
+    <link rel="stylesheet" href="/assets/css/Home_style.css" />
+    <link rel="stylesheet" href="/assets/css/Responsive/About_responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+
+<body>
+
+    <!-- 1) Top blue line: 1440×36 -->
+    <div class="topline">
+        <div class="canvas">
+            <p>OPEN 10AM TO 6PM (LAST ELEVATOR UP 5:30PM)</p>
+        </div>
+    </div>
+
+    <!-- 2) Header: 1440×80 -->
+    <header class="header">
+        <div class="canvas">
+            <div class="header-inner">
+                <div class="navwrap">
+                    <a class="brand" href="/Home.html">
+                        <img src="/assets/images/home/logo.svg" alt="Vancouver Lookout" />
+                    </a>
+
+                    <!-- Hamburger Btn -->
+                    <button class="menu-toggle" id="menuToggle">
+                        <img src="/assets/icons/hamburger.svg" alt="Menu" />
+                    </button>
+
+                    <nav class="nav_links">
+                        <a href="/About.html">About</a>
+                        <a href="/Hours.html">Plan Your Visit</a>
+                        <a href="/Event.html">Private Rentals</a>
+                        <a href="/Contact.html">Contact</a>
+                    </nav>
+                    <button class="buy" href="#">
+                        <span class="text">Buy Now</span>
+                        <span class="btn-img">
+                            <img src="/assets/icons/Arrow Right Up.svg" alt="" />
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Nav -->
+        <div class="mobile-nav" id="mobileNav">
+            <p class="mobile-hours">OPEN 10AM TO 6PM (LAST ELEVATOR UP 5:30PM)</p>
+            <div class="mobile-top">
+                <img src="/assets/images/home/logo.svg" alt="Vancouver Lookout" class="mobile-logo" />
+                <button class="close-btn" id="closeMenu">
+                    <img src="/assets/icons/hamburger_close.svg" alt="Close" />
+                </button>
+            </div>
+
+            <div class="mobile-menu-main">
+                <ul class="mobile-menu">
+                    <li class="dropdown">
+                        <a href="/About.html">ABOUT</a>
+                    </li>
+                    <li class="dropdown">
+                        <a href="/Hours.html">PLAN YOUR VISIT</a>
+                    </li>
+                    <li><a href="/Event.html">PRIVATE RENTALS</a></li>
+                    <li><a href="/Contact.html">CONTACT</a></li>
+                </ul>
+
+                <button class="buy mobile-buy">
+                    <span class="text">Buy Now</span>
+                    <span class="btn-img">
+                        <img src="/assets/icons/Arrow Right Up.svg" alt="" />
+                    </span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- =====HERO SECTION===== -->
+    <section class="about_hero">
+        <div class="canvas" id="about-canvas">
+            <div class="about_hero_image">
+                <div class="overlay-content">
+                    <h2>Beyond the View:</h2>
+                    <h2>Vancouver from Above</h2>
+                    <p>Stories, insights, and snapshots from the city’s most iconic lookout.</p>
+                </div>
+            </div>
+
+            <!-- <div class="info-card">
+                <div class="info-item">
+                    <h3>168 m</h3>
+                    <span>Glass elevator ride</span>
+                </div>
+                <div class="info-item">
+                    <h3>360°</h3>
+                    <span>Panoramic sights</span>
+                </div>
+                <div class="info-item">
+                    <h3>1977</h3>
+                    <span>Iconic feature</span>
+                </div>
+                <div class="info-item">
+                    <h3>WZMH</h3>
+                    <span>Architects</span>
+                </div>
+            </div> -->
+            <div class="stats-box">
+                <div class="stat-item">
+                    <h3>168 m</h3>
+                    <p>Glass elevator ride</p>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="stat-item">
+                    <h3>360°</h3>
+                    <p>Panoramic sights</p>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="stat-item">
+                    <h3>1977</h3>
+                    <p>Iconic feature</p>
+                </div>
+
+                <div class="divider" id="third"></div>
+
+                <div class="stat-item">
+                    <h3>WZMH</h3>
+                    <p>Architects</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====HERO SECTION OVER===== -->
+
+
+
+    <!-- SEC 2 START -->
+    <!-- <section class="timeline-section">
+        <div class="canvas">
+            <div class="timeline-inner">
+                <div class="timeline-header">
+                    <p class="small-title">HISTORY</p>
+                    <h2>A Tower with a View and a History</h2>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-progress">
+                        <div class="progress-fill"></div>
+                        <div class="progress-dot"></div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">1928</div>
+                        <div class="timeline-dot"></div>
+
+                        <div class="timeline-content">
+                            <h3>Spencer Building</h3>
+                            <p>
+                                The site’s story begins with the original Spencer Building, completed in 1928.
+                                This early structure formed the foundation around which later development would grow.
+                            </p>
+                            <div class="imgs">
+                                <img src="/assets/images/about/history_img1.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-year">1977</div>
+                        <div class="timeline-dot"></div>
+
+                        <div class="timeline-content">
+                            <h3>Harbour Centre and the Vancouver Lookout</h3>
+                            <p>
+                                In 1977 the Harbour Centre complex was constructed over and around the Spencer Building.
+                                Designed by WZMH Architects (the same firm that designed Toronto’s CN Tower), the new
+                                tower is equivalent to 40 stories and reflects the Brutalist/Modernist architectural
+                                style that was popular in Vancouver at the time. The Vancouver Lookout was officially
+                                opened by American astronaut Neil Armstrong on August 13, 1977, when it was the tallest
+                                building in the city.
+                            </p>
+                            <div class="imgs">
+                                <img src="/assets/images/about/history_img2.jpg" alt="">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-year">Today</div>
+                        <div class="timeline-dot"></div>
+
+                        <div class="timeline-content">
+                            <h3>A Vancouver Icon</h3>
+                            <p>
+                                Now the Lookout ranks as the 8th tallest building in Vancouver at 168 meters (553 feet).
+                                The observation deck continues to offer panoramic views of the city and region. The
+                                tower is fitted with LED color-changing lights (2,390 W total) that are regularly
+                                illuminated for holidays, community events, and charitable campaigns.
+                            </p>
+                            <p>To request a
+                                light-up, contact info@vancouverlookout.com.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <section class="timeline-section">
+        <div class="canvas">
+            <div class="timeline-inner">
+                <div class="timeline-header">
+                    <p class="small-title">HISTORY</p>
+                    <h2>A Tower with a View and a History</h2>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-progress">
+                        <div class="progress-fill"></div>
+                        <div class="progress-dot"></div>
+                    </div>
+                    <div class="timeline-item" id="timeline-1">
+                        <div class="timeline-year">1928</div>
+                        <div class="timeline-dot"></div>
+
+                        <div class="timeline-content">
+                            <h3>Spencer Building</h3>
+                            <p>
+                                The site’s story begins with the original Spencer Building, completed in 1928.
+                                This early structure formed the foundation around which later development would grow.
+                            </p>
+                            <div class="imgs">
+                                <img src="/assets/images/about/history_img1.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item" id="timeline-2">
+                        <div class="timeline-year">1977</div>
+                        <div class="timeline-dot"></div>
+
+                        <div class="timeline-content">
+                            <h3>Harbour Centre and the Vancouver Lookout</h3>
+                            <p id="cont2">
+                                In 1977 the Harbour Centre complex was constructed over and around the Spencer Building.
+                                Designed by WZMH Architects (the same firm that designed Toronto’s CN Tower), the new
+                                tower is equivalent to 40 stories and reflects the Brutalist/Modernist architectural
+                                style that was popular in Vancouver at the time. The Vancouver Lookout was officially
+                                opened by American astronaut Neil Armstrong on August 13, 1977, when it was the tallest
+                                building in the city.
+                            </p>
+                            <div class="imgs">
+                                <img src="/assets/images/about/history_img2.jpg" alt="">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item" id="timeline-3">
+                        <div class="timeline-year">Today</div>
+                        <div class="timeline-dot"></div>
+
+                        <div class="timeline-content">
+                            <h3>A Vancouver Icon</h3>
+                            <p id="cont3">
+                                Now the Lookout ranks as the 8th tallest building in Vancouver at 168 meters (553 feet).
+                                The observation deck continues to offer panoramic views of the city and region. The
+                                tower is fitted with LED color-changing lights (2,390 W total) that are regularly
+                                illuminated for holidays, community events, and charitable campaigns.
+                            </p>
+                            <p>To request a
+                                light-up, contact info@vancouverlookout.com.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--SEC 2 OVER -->
+
+    <!-- SEC 3 START -->
+    <section class="interest-section">
+        <div class="canvas">
+            <div class="interest-section-inner">
+                <div class="interest-title-sec">
+                    <p class="interest_eyebrow">Vancouver Lookout</p>
+                    <h2 class="interest-title">You May Be Interested In</h2>
+                </div>
+                <div class="interest-grid">
+                    <div class="interest-grid-1">
+                        <div class="interest-card first" data-flag="🇩🇪">
+                            <img src="/assets/images/about/about_sec3_img1.png" alt="">
+                            <div class="caption">Vancouver City View</div>
+                        </div>
+
+                        <div class="interest-card second">
+                            <img src="/assets/images/about/about_sec3_img2.png" alt="">
+                            <div class="caption">Canada Place and Waterfront</div>
+                        </div>
+
+                        <div class="interest-card third">
+                            <img src="/assets/images/about/about_sec3_img3.png" alt="">
+                            <div class="caption">Vancouver Lookout Tower Closeup</div>
+                        </div>
+                    </div>
+                    <div class="interest-grid-2">
+                        <div class="interest-card">
+                            <img src="/assets/images/about/about_sec3_img4.png" alt="">
+                            <div class="caption">Cruise Ships from Observation Deck</div>
+                        </div>
+
+                        <div class="interest-card">
+                            <img src="/assets/images/about/about_sec3_img5.jpg" alt="">
+                            <div class="caption">Vancouver Port Night Lights</div>
+                        </div>
+
+                        <div class="interest-card">
+                            <img src="/assets/images/about/about_sec3_img6.png" alt="">
+                            <div class="caption">Dusk To Dawn Views</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- SEC 3 OVER -->
+
+    <!-- SEC 4 START -->
+    <section class="faq">
+        <div class="canvas">
+            <div class="faq__inner">
+                <div class="title-sec">
+                    <div class="faq__eyebrow">Frequently Asked Questions</div>
+                    <h1 class="faq__title">Everything You Need to Know</h1>
+                </div>
+
+                <div class="faq__list">
+                    <div class="faq-row">
+                        <details class="faq-item faq-item--lead" open>
+                            <summary class="faq-item_summary">
+                                What is the Vancouver Lookout?
+                            </summary>
+                            <div class="faq-item_content">
+                                Vancouver Lookout is an observation tower offering panoramic
+                                views of the city, mountains, and ocean from a glass elevator
+                                ride to the top.
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="faq-row">
+                        <details class="faq-item">
+                            <summary class="faq-item_summary">
+                                How high is the Vancouver Lookout?
+                            </summary>
+                            <div class="faq-item_content">
+                                The tower stands approximately 168 meters above street level
+                                at its viewing deck.
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="faq-row">
+                        <details class="faq-item">
+                            <summary class="faq-item_summary">
+                                When was the Vancouver Lookout established?
+                            </summary>
+                            <div class="faq-item_content">
+                                It opened in 1977 as part of the Harbour Centre complex.
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="faq-row">
+                        <details class="faq-item">
+                            <summary class="faq-item_summary">
+                                Are there any special experiences available?
+                            </summary>
+                            <div class="faq-item_content">
+                                Seasonal events and guided highlights are offered; check the
+                                venue’s schedule for current options.
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="faq-row">
+                        <details class="faq-item">
+                            <summary class="faq-item_summary">
+                                Is the Vancouver Lookout accessible?
+                            </summary>
+                            <div class="faq-item_content">
+                                Yes—elevators, accessible washrooms, and wide pathways are
+                                provided for a smoother visit.
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="faq_cta">
+                    <a class="pill" href="#" aria-label="View all frequently asked questions">
+                        View All Frequently Asked Questions
+                        <img src="/assets/icons/Arrow Right Up.svg" alt="rightUp" />
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ACCORDING SECTION END -->
+    <!-- SEC 4 OVER -->
+
+
+    <!-- SEC 5 START -->
+    <!-- <section class="social-section">
+        <div class="canvas">
+            <div class="social-inner">
+                <div class="social-header">
+                    <h2>
+                        Share your <span>Vancouver view</span> <br>from above with everyone
+                    </h2>
+
+                    <p class="tagline">
+                        TAG US @VANCOUVERLOOKOUT — <strong>#SEEITALLFROMHERE</strong>
+                    </p>
+
+                    <button class="social-btn">
+                        <p>
+                            Let's See Your View
+                        </p>
+                        <img src="/assets/icons/Arrow Right Up.svg" alt="">
+                    </button>
+                </div>
+
+                <div class="scroll-wrapper">
+                    <div class="carousel-container">
+                        <div class="carousel-track">
+                            <div class="card">
+                                <img src="/assets/images/about/view_slider1_img.jpg" />
+                            </div>
+
+                            <div class="card center-card">
+                                <img src="/assets/images/about/view_slider2_img.jpg" />
+                            </div>
+
+                            <div class="card">
+                                <img src="/assets/images/about/view_slider3_img.jpg" />
+                            </div>
+
+                            <div class="card">
+                                <img src="/assets/images/about/view_slider4_img.jpg" />
+                            </div>
+                            <div class="card">
+                                <img src="/assets/images/about/view_slider5_img.jpg" />
+                            </div>
+
+
+                            <div class="card">
+                                <img src="/assets/images/about/view_slider1_img.jpg" />
+                            </div>
+
+                            <div class="card center-card">
+                                <img src="/assets/images/about/view_slider2_img.jpg" />
+                            </div>
+
+                            <div class="card">
+                                <img src="/assets/images/about/view_slider3_img.jpg" />
+                            </div>
+
+                            <div class="card">
+                                <img src="/assets/images/about/view_slider4_img.jpg" />
+                            </div>
+                            <div class="card">
+                                <img src="/assets/images/about/view_slider5_img.jpg" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section> -->
+    <div class="social">
+        <div class="social-header">
+            <h2>
+                Share your <span>Vancouver view</span> from above with everyone
+            </h2>
+
+            <p class="tagline">
+                TAG US @VANCOUVERLOOKOUT — <strong>#SEEITALLFROMHERE</strong>
+            </p>
+
+            <button class="social-btn">
+                <p>
+                    Let's See Your View
+                </p>
+                <img src="/assets/icons/Arrow Right Up.svg" alt="">
+            </button>
+        </div>
+
+        <div class="slider-container">
+
+            <div class="mobile-frame">
+                <img src="/assets/images/about/mobile.png" alt>
+            </div>
+            <img src="/assets/icons/audiotour/card_1_logo.svg" class="flag flag1">
+            <img src="/assets/icons/audiotour/card_2_logo.svg" class="flag flag2">
+            <img src="/assets/icons/audiotour/card_3_logo.svg" class="flag flag3">
+            <img src="/assets/icons/audiotour/card_4_logo.svg" class="flag flag4">
+
+            <div class="slider-track" id="sliderTrack">
+
+                <!-- duplicated for infinite smooth loop -->
+                <div class="slide"><img src="/assets/images/about/view_slider1_img.jpg"></div>
+                <div class="slide"><img src="/assets/images/about/view_slider2_img.jpg"></div>
+                <div class="slide"><img src="/assets/images/about/view_slider3_img.jpg"></div>
+                <div class="slide"><img src="/assets/images/about/view_slider4_img.jpg"></div>
+                <div class="slide"><img src="/assets/images/about/view_slider5_img.jpg"></div>
+
+                <!-- duplicate again -->
+                <div class="slide"><img src="/assets/images/about/view_slider1_img.jpg"></div>
+                <div class="slide"><img src="/assets/images/about/view_slider2_img.jpg"></div>
+                <div class="slide"><img src="/assets/images/about/view_slider3_img.jpg"></div>
+                <div class="slide"><img src="/assets/images/about/view_slider4_img.jpg"></div>
+                <div class="slide"><img src="/assets/images/about/view_slider5_img.jpg"></div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- SEC 5 OVER -->
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="canvas">
+            <div class="footer-card">
+                <div class="footer-inner">
+                    <div class="footer-wrapper">
+                        <div class="footer-left">
+                            <div class="f-brand">
+                                <img src="assets/images/home/footer_logo.svg" alt="Vancouver Lookout" />
+                            </div>
+                            <div class="main-block">
+                                <div class="f-block">
+                                    <span class="f-label">EMAIL</span>
+                                    <a class="f-link"
+                                        href="mailto:info@vancouverlookout.com">info@vancouverlookout.com</a>
+                                </div>
+
+                                <div class="f-block">
+                                    <span class="f-label">SUPPORT</span>
+                                    <a class="f-link"
+                                        href="mailto:ticketsupport@vancouverlookout.com">ticketsupport@vancouverlookout.com</a>
+                                </div>
+
+                                <div class="f-block">
+                                    <span class="f-label">ADDRESS</span>
+                                    <p class="f-text">
+                                        555 West Hastings Street,<br />
+                                        Vancouver, BC V6B 4N6, Canada
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="f-social">
+
+                                <img src="/assets/icons/FacebookLogo.svg" alt="fblogo" />
+                                <img src="/assets/icons/InstagramLogo.svg" alt="InstaLogo" />
+
+                            </div>
+                        </div>
+
+                        <div class="footer-right">
+                            <a
+                                href="https://www.google.com/maps/place/Vancouver+Lookout/@49.2849182,-123.1122284,568m/data=!3m2!1e3!4b1!4m6!3m5!1s0x5486717860aced7d:0x50dd6fe331e37ba1!8m2!3d49.2849182!4d-123.1122284!16s%2Fg%2F1tfv070d?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D">
+                                <picture>
+                                    <source media="(max-width: 767px)"
+                                        srcset="/assets/images/footer/Footer_map_mobile.png">
+                                    <img src="/assets/images/footer/Footer_map.svg" alt="Footer_map">
+                                </picture>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <a href="#" class="f-legal">Privacy &amp; Policy</a>
+                        <span class="f-copy">Copyright © 2025 Vancouver Lookout. All rights reserved.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </footer>
+    <!-- FOOTER OVER -->
+
+    <!-- <script>
+        (() => {
+            const timeline = document.querySelector('.timeline');
+            const progressFill = document.querySelector('.progress-fill');
+            const progressDot = document.querySelector('.progress-dot');
+            const items = Array.from(document.querySelectorAll('.timeline-item'));
+            if (!timeline || !progressFill || !progressDot || !items.length) return;
+
+            let dotPositions = [], totalH = 0;
+            let rawY = 0, targetY = 0, currentY = 0;
+
+            const calc = () => {
+                const tRect = timeline.getBoundingClientRect();
+                const tTop = tRect.top + window.scrollY;
+                totalH = timeline.offsetHeight;
+
+                dotPositions = items
+                    .map(it => {
+                        const d = it.querySelector('.timeline-dot');
+                        if (!d) return null;
+                        const r = d.getBoundingClientRect();
+                        const center = r.top + window.scrollY + r.height / 2;
+                        // position relative to top of timeline, clamped into [0, totalH]
+                        const pos = Math.max(0, Math.min(totalH, Math.round(center - tTop)));
+                        return { dot: d, item: it, pos };
+                    })
+                    .filter(Boolean);
+            };
+
+            const updateRawY = () => {
+                const r = timeline.getBoundingClientRect();
+                // p ranges ~0..1 depending on how timeline sits in viewport
+                const p = (window.innerHeight - r.top) / (r.height + window.innerHeight);
+                rawY = Math.min(Math.max(p, 0), 1) * totalH;
+
+                if (dotPositions.length) {
+                    // find nearest position index
+                    let nearestIndex = 0;
+                    let md = Math.abs(dotPositions[0].pos - rawY);
+                    for (let i = 1; i < dotPositions.length; i++) {
+                        const d = Math.abs(dotPositions[i].pos - rawY);
+                        if (d < md) { md = d; nearestIndex = i; }
+                    }
+                    targetY = dotPositions[nearestIndex].pos;
+
+                    // Set dot active states up to nearestIndex (optional)
+                    dotPositions.forEach((dp, i) => {
+                        // dots filled up to the selected dot
+                        dp.dot.classList.toggle('active', i <= nearestIndex);
+                        // ONLY the nearest timeline-item gets the .active class
+                        dp.item.classList.toggle('active', i === nearestIndex);
+                    });
+                } else {
+                    // fallback when no dots
+                    targetY = rawY;
+                }
+            };
+
+            const raf = () => {
+                currentY += (targetY - currentY) * 0.12;
+                if (Math.abs(targetY - currentY) < 0.3) currentY = targetY;
+                progressFill.style.height = Math.max(0, Math.min(totalH, currentY)) + 'px';
+                progressDot.style.top = Math.max(0, currentY - progressDot.offsetHeight / 2) + 'px';
+                requestAnimationFrame(raf);
+            };
+
+            const init = () => { calc(); updateRawY(); };
+            window.addEventListener('scroll', updateRawY, { passive: true });
+            window.addEventListener('resize', () => { calc(); updateRawY(); });
+            window.addEventListener('load', () => { calc(); updateRawY(); });
+
+            if (window.ResizeObserver) {
+                new ResizeObserver(() => { calc(); updateRawY(); }).observe(timeline);
+            }
+
+            init();
+            raf();
+        })();
+
+        // carousel
+
+        const track = document.querySelector(".carousel-track");
+
+        // ⭐ Duplicate the items (infinite loop)
+        const originalItems = track.innerHTML;
+        track.innerHTML += originalItems;
+
+        let speed = 1;
+        let x = 0;
+
+        // Cached item list (after duplication)
+        let items;
+
+        function refreshItems() {
+            items = document.querySelectorAll(".carousel-track .item");
+        }
+
+        refreshItems();
+
+        // ⭐ Animation Loop
+        function animate() {
+            x += speed;
+
+            const totalWidth = track.scrollWidth / 2;
+            if (x >= totalWidth) x = 0;
+
+            track.style.transform = `translateX(-${x}px)`;
+
+            detectCenter();
+            requestAnimationFrame(animate);
+        }
+
+        // ⭐ Detect center item
+        function detectCenter() {
+            const wrapper = document.querySelector(".carousel-wrapper");
+
+            if (!items.length) return;
+
+            const wrapperRect = wrapper.getBoundingClientRect();
+            const centerX = wrapperRect.left + wrapperRect.width / 2;
+
+            let closest = null;
+            let closestDist = Infinity;
+
+            items.forEach(item => {
+                const rect = item.getBoundingClientRect();
+                const itemCenter = rect.left + rect.width / 2;
+
+                const dist = Math.abs(centerX - itemCenter);
+
+                if (dist < closestDist) {
+                    closestDist = dist;
+                    closest = item;
+                }
+            });
+
+            // ⭐ Remove previous 'center'
+            items.forEach(i => i.classList.remove("center"));
+
+            // ⭐ Add only to exact center
+            if (closest) closest.classList.add("center");
+        }
+
+        animate();
+    </script> -->
+
+
+    <script>
+
+        // timeline start ================================
+
+        (() => {
+            const timeline = document.querySelector('.timeline');
+            const progressFill = document.querySelector('.progress-fill');
+            const progressDot = document.querySelector('.progress-dot');
+            const items = Array.from(document.querySelectorAll('.timeline-item'));
+            if (!timeline || !progressFill || !progressDot || !items.length) return;
+
+            let dotPositions = [], totalH = 0;
+            let rawY = 0, targetY = 0, currentY = 0;
+
+            const calc = () => {
+                const tRect = timeline.getBoundingClientRect();
+                const tTop = tRect.top + window.scrollY;
+                totalH = timeline.offsetHeight;
+                dotPositions = items
+                    .map(it => {
+                        const d = it.querySelector('.timeline-dot');
+                        if (!d) return null;
+                        const r = d.getBoundingClientRect();
+                        const center = r.top + window.scrollY + r.height / 2;
+                        return { dot: d, pos: Math.max(0, Math.min(totalH, Math.round(center - tTop))) };
+                    })
+                    .filter(Boolean);
+            };
+
+            const updateRawY = () => {
+                const r = timeline.getBoundingClientRect();
+                const p = (window.innerHeight - r.top) / (r.height + window.innerHeight);
+                rawY = Math.min(Math.max(p, 0), 1) * totalH;
+                if (dotPositions.length) {
+                    let nearest = dotPositions[0], md = Math.abs(nearest.pos - rawY);
+                    for (let i = 1; i < dotPositions.length; i++) {
+                        const d = Math.abs(dotPositions[i].pos - rawY);
+                        if (d < md) { md = d; nearest = dotPositions[i]; }
+                    }
+                    targetY = nearest.pos;
+                } else {
+                    targetY = rawY;
+                }
+
+                dotPositions.forEach(({ dot, pos }) => dot.classList.toggle('active', pos <= targetY + 1));
+            };
+
+
+            const raf = () => {
+                currentY += (targetY - currentY) * 0.12;
+                if (Math.abs(targetY - currentY) < 0.3) currentY = targetY;
+                progressFill.style.height = Math.max(0, Math.min(totalH, currentY)) + 'px';
+                progressDot.style.top = Math.max(0, currentY - progressDot.offsetHeight / 2) + 'px';
+                requestAnimationFrame(raf);
+            };
+
+
+            const init = () => { calc(); updateRawY(); };
+            window.addEventListener('scroll', updateRawY, { passive: true });
+            window.addEventListener('resize', () => { calc(); updateRawY(); });
+
+            window.addEventListener('load', () => { calc(); updateRawY(); });
+
+
+            if (window.ResizeObserver) {
+                new ResizeObserver(() => { calc(); updateRawY(); }).observe(timeline);
+            }
+
+            init();
+            raf();
+        })();
+
+        document.addEventListener("DOMContentLoaded", () => {
+            const timeline = document.querySelector(".timeline");
+            const line = document.querySelector(".timeline-progress");
+            const fill = document.querySelector(".progress-fill");
+            const activeDot = document.querySelector(".progress-dot");
+            const dots = Array.from(document.querySelectorAll(".timeline-dot"));
+
+            if (!timeline || !line || !fill || !activeDot || !dots.length) return;
+
+            function updateTimeline() {
+                const viewportCenter = window.innerHeight / 2;
+
+                // 1) find which dot is closest to viewport center
+                let closestIndex = 0;
+                let minDist = Infinity;
+
+                dots.forEach((dot, i) => {
+                    const rect = dot.getBoundingClientRect();
+                    const centerY = rect.top + rect.height / 2;
+                    const dist = Math.abs(centerY - viewportCenter);
+                    if (dist < minDist) {
+                        minDist = dist;
+                        closestIndex = i;
+                    }
+                });
+
+                const currentDot = dots[closestIndex];
+
+                // 2) measure current dot relative to the line
+                const lineRect = line.getBoundingClientRect();
+                const dotRect = currentDot.getBoundingClientRect();
+                const dotCenterY = dotRect.top + dotRect.height / 2;
+                const relativeY = dotCenterY - lineRect.top;
+
+                // 3) move blue active dot + fill to EXACT same Y
+                activeDot.style.top = (relativeY - activeDot.offsetHeight / 2) + "px";
+                fill.style.height = relativeY + "px";
+
+                // 4) opacity: current grey dot hidden, others visible
+                dots.forEach((dot, i) => {
+                    dot.classList.toggle("active", i === closestIndex);
+                });
+
+                const items = Array.from(document.querySelectorAll(".timeline-item"));
+
+                // match each item to its dot using position (NOT index)
+                items.forEach(item => item.classList.remove("active-year"));
+
+                // get the item nearest to the closest dot
+                const activeItem = dots[closestIndex].closest(".timeline-item");
+
+                if (activeItem) {
+                    activeItem.classList.add("active-year");
+                }
+
+            }
+
+            window.addEventListener("scroll", updateTimeline, { passive: true });
+            window.addEventListener("resize", updateTimeline);
+            updateTimeline();
+        });
+
+        // timeline end ================================
+
+
+        /* Fixed JS: snap slides to the phone's horizontal screen center (not PNG center).
+   - Uses the phone mockup image as reference (local uploaded file used below).
+   - Snaps slide into exact horizontal center, then pauses, then resumes.
+*/
+
+        const track = document.getElementById("sliderTrack");
+        const phoneEl = document.querySelector(".mobile-frame img");
+
+        // Use the uploaded phone mockup (remove/change if you already specify src in HTML)
+        if (phoneEl) phoneEl.src = "/assets/images/about/mobile.png";
+
+        track.style.animation = "none"; // ensure CSS animation won't fight JS
+
+        let slides = Array.from(track.querySelectorAll(".slide"));
+
+        // CONFIG
+        const speedPxPerSec = 120;   // pixels per second movement
+        const pauseMs = 2000;        // pause time when centered
+        const centerThresholdPx = 40; // hit area (px) to consider "close enough" before snapping
+
+        // STATE
+        let pos = 0;            // translateX position applied to track
+        let lastTime = null;
+        let pausedUntil = 0;    // timestamp (performance.now()) until movement is paused
+        let lastCentered = null; // last slide that was centered
+
+        // helper: apply transform
+        function applyPos() {
+            track.style.transform = `translate3d(${pos}px,0,0)`;
+        }
+
+        // helper: compute the phone *inner screen* horizontal center
+        // we subtract a small bezel fraction to target the visible screen area of your PNG
+        function getPhoneScreenCenterX() {
+            const r = phoneEl.getBoundingClientRect();
+            // tweak bezel fractions if your PNG has thicker borders
+            const bezelLeft = r.width * 0.055;   // left bezel width (fraction of phone width)
+            const bezelRight = r.width * 0.055;  // right bezel width
+            const screenLeft = r.left + bezelLeft;
+            const screenRight = r.right - bezelRight;
+            return (screenLeft + screenRight) / 2;
+        }
+
+        // snap the given slide so it's exactly centered in the phone screen
+        function snapSlideToCenter(slide) {
+            const phoneCenterX = getPhoneScreenCenterX();
+            const sRect = slide.getBoundingClientRect();
+            const slideCenterX = sRect.left + sRect.width / 2;
+
+            // how much we must move the whole track (position) to align slideCenterX -> phoneCenterX
+            const correction = phoneCenterX - slideCenterX;
+
+            pos += correction;         // move track by correction
+            applyPos();
+        }
+
+        // center-check and handle pause
+        function checkAndHandleCenter(now) {
+            if (!phoneEl) return;
+
+            const phoneCenter = getPhoneScreenCenterX();
+
+            slides.forEach(slide => {
+                const rect = slide.getBoundingClientRect();
+                const slideCenter = rect.left + rect.width / 2;
+                const dist = Math.abs(slideCenter - phoneCenter);
+
+                // if slide is within threshold and not already handled & not currently paused
+                if (dist < centerThresholdPx && now > pausedUntil && slide !== lastCentered) {
+                    // snap exactly
+                    snapSlideToCenter(slide);
+
+                    // mark centered
+                    slide.classList.add("is-center");
+                    lastCentered = slide;
+
+                    // pause motion
+                    pausedUntil = now + pauseMs;
+
+                    // remove center class shortly before resume for a smooth exit
+                    setTimeout(() => {
+                        if (slide && slide.classList) slide.classList.remove("is-center");
+                    }, Math.max(0, pauseMs - 150));
+                }
+
+                // clear lastCentered when it moves away sufficiently
+                if (dist > centerThresholdPx + 80 && slide === lastCentered && now > pausedUntil) {
+                    lastCentered = null;
+                }
+            });
+        }
+
+        // main animation loop (time-delta based)
+        function loop(now) {
+            if (!lastTime) lastTime = now;
+            const dt = (now - lastTime) / 1000;
+            lastTime = now;
+
+            // move only when not paused
+            if (now > pausedUntil) {
+                pos -= speedPxPerSec * dt;
+
+                // infinite wrap (we rely on duplicated slides in markup)
+                const halfWidth = track.scrollWidth / 2;
+                if (Math.abs(pos) > halfWidth) {
+                    pos += halfWidth;
+                    lastCentered = null; // allow re-trigger after wrap
+                }
+                applyPos();
+            }
+
+            checkAndHandleCenter(now);
+            requestAnimationFrame(loop);
+        }
+
+        // initial position: place track so first slides are roughly centered
+        function init() {
+            slides = Array.from(track.querySelectorAll(".slide"));
+            pos = -Math.floor(track.scrollWidth / 4); // start offset
+            applyPos();
+        }
+
+        // start
+        window.addEventListener("load", () => {
+            init();
+            requestAnimationFrame(loop);
+        });
+
+        window.addEventListener("resize", () => {
+            init();
+        });
+    </script>
+
+    <script>
+        // mobile -- nav
+
+        const menuToggle = document.getElementById("menuToggle");
+        const closeMenu = document.getElementById("closeMenu");
+        const mobileNav = document.getElementById("mobileNav");
+
+        menuToggle.addEventListener("click", () => {
+            mobileNav.classList.add("active");
+        });
+
+        closeMenu.addEventListener("click", () => {
+            mobileNav.classList.remove("active");
+        });
+
+        // mobile -- nav
+
+
+        const section = document.querySelector(".section-lookout");
+        const card = section.querySelector(".lookout-card");
+
+        window.addEventListener("scroll", () => {
+            const secRect = section.getBoundingClientRect();
+            const cardRect = card.getBoundingClientRect();
+            const viewH = window.innerHeight;
+
+            const inView = secRect.top < viewH * 0.7 && secRect.bottom > viewH * 0.25;
+            const covered = cardRect.top < 160; if (inView && !covered) {
+                section.classList.add("active");
+                section.classList.remove("covered");
+            } else if (inView && covered) {
+                section.classList.add("covered");
+                section.classList.remove("active");
+            } else { section.classList.remove("active", "covered"); }
+        });
+        jQuery(document).ready(function ($) {
+            $('.mv-logos').slick({
+                slidesToShow: 6, slidesToScroll: 1, infinite:
+                    true, autoplay: true, autoplaySpeed: 0, speed: 4000, cssEase: 'linear', arrows: false, dots: false,
+                pauseOnHover: false, variableWidth: true, centerMode: false, swipe: false, touchMove: false
+            });
+            $('.t-slider').slick({
+                slidesToShow: 1, slidesToScroll: 1, infinite: true, autoplay: false, arrows: false,
+                dots: true, fade: true, cssEase: 'linear', customPaging: function (slider, i) {
+                    return '<span class="t-dot"></span>';
+                }
+            });
+        });
+
+
+
+    </script>
+
+
+</body>
+
+</html>
